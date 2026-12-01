@@ -1,5 +1,5 @@
 {
-  "generato": "2026-11-30",
+  "generato": "2026-12-01",
   "errori": [],
   "bandi": [
     {
@@ -7,7 +7,7 @@
       "ente": "MUR",
       "titolo": "Bando congiunto JPI Oceans “Ocean Oxygen Loss” 2026: preinformazione",
       "url": "http://www.ricercainternazionale.mur.gov.it/notizie/2026/bando-congiunto-jpi-oceans-“ocean-oxygen-loss”-2026-preinformazione.aspx",
-      "data_lettura": "2026-11-30",
+      "data_lettura": "2026-12-01",
       "data_pubblicazione": "2026-11-04",
       "scadenza": {
         "valore": null,
@@ -61,7 +61,7 @@
       "ente": "MUR",
       "titolo": "SBEP - Preannuncio quarta call transazionale 2026",
       "url": "http://www.ricercainternazionale.mur.gov.it/notizie/2026/sbep-preannuncio-quarta-call-transazionale-2026.aspx",
-      "data_lettura": "2026-11-30",
+      "data_lettura": "2026-12-01",
       "data_pubblicazione": "2026-07-27",
       "scadenza": {
         "valore": null,
@@ -102,6 +102,60 @@
         "ambiti": [
           "industria_elettronica"
         ],
+        "cancro": false,
+        "linee": [],
+        "ruolo": "supporto",
+        "contributi": []
+      },
+      "prima_visto": "2026-10-29",
+      "iniziale": true
+    },
+    {
+      "canale": "Nazionale",
+      "ente": "MUR",
+      "titolo": "Bando PRIN 2026",
+      "url": "https://prin.mur.gov.it/",
+      "data_lettura": "2026-12-01",
+      "data_pubblicazione": null,
+      "scadenza": {
+        "valore": "2026-12-01",
+        "stato": "da_verificare",
+        "citazione": " Accesso PI NEW - BANDO PRIN 2026 – DDG 1 dicembre 2026",
+        "motivo": "Più date nel testo: verificare quale è la chiusura"
+      },
+      "durata": {
+        "valore": null,
+        "stato": "non_presente",
+        "citazione": null,
+        "motivo": "Non estratta"
+      },
+      "budget": {
+        "valore": null,
+        "stato": "non_presente",
+        "citazione": null,
+        "motivo": "Non estratto"
+      },
+      "ammissibilita": {
+        "valore": null,
+        "stato": "non_presente",
+        "citazione": null,
+        "motivo": "Il testo letto non indica i destinatari"
+      },
+      "testo_fonte": "- Decreto Direttoriale n. 2298 del 10 Aprile 2026 Accesso PI NEW - BANDO PRIN 2026 – DDG 1 dicembre 2026, n. 81 – MACROSETTORE SH – APPROVAZIONE DELLA GRADUATORIA DEL MACROSETTORE SH PER L'ASSEGNAZIONE DELLE ULTERIORI RISORSE DISPONIBILI",
+      "rilevanza": {
+        "punteggio": 7,
+        "stato": "parole_chiave",
+        "motivazione": "Bando di ricerca aperto a tutti i settori (PRIN/FIS/Synergy): il tema del gruppo non compare nel testo, ma il gruppo può candidarsi. Punteggio fisso, da valutare a mano.",
+        "temi": [
+          "bando_generalista_ricerca"
+        ],
+        "evidenze": [],
+        "destinatari": {
+          "valore": "non_indicato",
+          "citazione": null
+        },
+        "rubrica": "parole-chiave-31",
+        "ambiti": [],
         "cancro": false,
         "linee": [],
         "ruolo": "supporto",
