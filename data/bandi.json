@@ -1,12 +1,12 @@
 {
-  "generato": "2026-12-01",
+  "generato": "2026-12-03",
   "bandi": [
     {
       "canale": "Regionale",
       "ente": "Regione Lazio / Lazio Innova",
       "titolo": "Individuazione di soggetti interessati a erogare interventi di formazione nell’ambito di contratti di apprendistato professionalizzante – III edizione",
       "url": "https://www.lazioeuropa.it/bandi/individuazione-di-soggetti-interessati-a-erogare-interventi-di-formazione-nellambito-di-contratti-di-apprendistato-professionalizzante-iii-edizione/",
-      "data_lettura": "2026-12-01",
+      "data_lettura": "2026-12-03",
       "scadenza": {
         "valore": null,
         "stato": "da_verificare",
@@ -56,7 +56,7 @@
       "ente": "Regione Lazio / Lazio Innova",
       "titolo": "Partecipazione degli studenti a viaggi di istruzione e a eventi di premiazione per la valorizzazione delle eccellenze (a. s. 2026/2027 e 2027/2028)",
       "url": "https://www.lazioeuropa.it/bandi/partecipazione-degli-studenti-a-viaggi-di-istruzione-e-a-eventi-di-premiazione-per-la-valorizzazione-delle-eccellenze-a-s-2026-2027-e-2027-2028/",
-      "data_lettura": "2026-12-01",
+      "data_lettura": "2026-12-03",
       "scadenza": {
         "valore": "2026-11-03",
         "stato": "confermato",
@@ -107,7 +107,7 @@
       "ente": "Regione Lazio / Lazio Innova",
       "titolo": "Adesione e registrazione di soggetti erogatori privati di servizi educativi per la prima infanzia",
       "url": "https://www.lazioeuropa.it/bandi/adesione-e-registrazione-di-soggetti-erogatori-privati-di-servizi-educativi-per-la-prima-infanzia/",
-      "data_lettura": "2026-12-01",
+      "data_lettura": "2026-12-03",
       "scadenza": {
         "valore": null,
         "stato": "non_presente",
@@ -158,7 +158,7 @@
       "ente": "Regione Lazio / Lazio Innova",
       "titolo": "Bonus occupazionale SALGO",
       "url": "https://www.lazioeuropa.it/bandi/bonus-occupazionale-salgo/",
-      "data_lettura": "2026-12-01",
+      "data_lettura": "2026-12-03",
       "scadenza": {
         "valore": "2027-04-30",
         "stato": "confermato",
@@ -209,7 +209,7 @@
       "ente": "Regione Lazio / Lazio Innova",
       "titolo": "Bonus occupazionale RI-SALGO",
       "url": "https://www.lazioeuropa.it/bandi/bonus-occupazionale-ri-salgo/",
-      "data_lettura": "2026-12-01",
+      "data_lettura": "2026-12-03",
       "scadenza": {
         "valore": "2027-04-30",
         "stato": "confermato",
@@ -260,7 +260,7 @@
       "ente": "Regione Lazio / Lazio Innova",
       "titolo": "Rafforzamento delle capacità manageriali delle imprese",
       "url": "https://www.lazioeuropa.it/bandi/rafforzamento-delle-capacita-manageriali-delle-imprese/",
-      "data_lettura": "2026-12-01",
+      "data_lettura": "2026-12-03",
       "scadenza": {
         "valore": "2026-12-22",
         "stato": "confermato",
@@ -311,7 +311,7 @@
       "ente": "Regione Lazio / Lazio Innova",
       "titolo": "Acchiappa Talenti",
       "url": "https://www.lazioeuropa.it/bandi/acchiappa-talenti-incentivi-alle-imprese-per-linserimento-lavorativo-di-giovani-e-adulti/",
-      "data_lettura": "2026-12-01",
+      "data_lettura": "2026-12-03",
       "scadenza": {
         "valore": "2027-06-15",
         "stato": "confermato",
@@ -362,7 +362,7 @@
       "ente": "Regione Lazio / Lazio Innova",
       "titolo": "Filiere Tecnologiche",
       "url": "https://www.lazioinnova.it/bandi/filiere-tecnologiche/",
-      "data_lettura": "2026-12-01",
+      "data_lettura": "2026-12-03",
       "scadenza": {
         "valore": "2027-03-02",
         "stato": "confermato",
@@ -416,7 +416,7 @@
       "ente": "Regione Lazio / Lazio Innova",
       "titolo": "Voucher Internazionalizzazione Pmi 2027",
       "url": "https://www.lazioinnova.it/bandi/voucher-internazionalizzazione-pmi-2027/",
-      "data_lettura": "2026-12-01",
+      "data_lettura": "2026-12-03",
       "scadenza": {
         "valore": "2027-01-21",
         "stato": "confermato",
@@ -468,7 +468,7 @@
       "ente": "Regione Lazio / Lazio Innova",
       "titolo": "Finanziamenti con provvista BEI e contributo in conto interessi",
       "url": "https://www.lazioinnova.it/bandi/finanziamenti-con-provvista-bei-e-contributo-in-conto-interessi/",
-      "data_lettura": "2026-12-01",
+      "data_lettura": "2026-12-03",
       "scadenza": {
         "valore": "2028-10-03",
         "stato": "confermato",
@@ -521,7 +521,7 @@
       "ente": "Regione Lazio / Lazio Innova",
       "titolo": "Giovani Attività Professionali 2026",
       "url": "https://www.lazioeuropa.it/bandi/giovani-attivita-professionali-2026/",
-      "data_lettura": "2026-12-01",
+      "data_lettura": "2026-12-03",
       "scadenza": {
         "valore": "2027-11-10",
         "stato": "confermato",
@@ -572,11 +572,11 @@
       "ente": "Regione Lazio / Lazio Innova",
       "titolo": "Progetto ABC – Atelier dell’Immaginario",
       "url": "https://www.lazioinnova.it/bandi/atelier-dellimmaginario/",
-      "data_lettura": "2026-12-01",
+      "data_lettura": "2026-12-03",
       "scadenza": {
-        "valore": "2026-12-03",
+        "valore": "2027-01-07",
         "stato": "confermato",
-        "citazione": " su GeCoWEB Plus entro le ore 17:00 del 3 dicembre 2026",
+        "citazione": ", scadenza prorogata alle ore 17:00 del 7 gennaio 2027",
         "motivo": null
       },
       "durata": {
@@ -597,7 +597,7 @@
         "citazione": "Queste attività possono essere riservate a particolari target quali i giovani e le donne, con particolare riferimento alla formazione imprenditoriale nei settori culturali e creativi, e le PMI locali, specie le Microimprese e le associazion",
         "motivo": "Il bando sembra riservato a imprese: probabile esclusione delle università"
       },
-      "testo_fonte": "Aperto martedì 13 Ottobre 2026 Documentazione Determinazione n. G13533 del 5 ottobre 2026 - Approvazione avviso pubblico Avviso pubblico Modulistica e istruzioni Estratto Pubblicato in GUUE Modello 1 - Proposta Progettuale Modello 1 - Istruzioni Uso di GeCoWEB PLus e documenti per la rendicontazione Schema Polizza Fideiussoria Allegato Polizza Fideiussoria - Dichiarazione Sostitutiva Fideiussore Luoghi della cultura - schede informative Programma FESR Lazio 2021-2027 Obiettivo Strategico 1 – Europa più competitiva e intelligente Obiettivo Specifico 3 – Rafforzare la crescita sostenibile e la competitività delle PMI Obiettivi La Regione Lazio, attraverso il presente Avviso, intende promuovere l’utilizzo dei seguenti 6 luoghi della cultura per valorizzare la creatività come motore dello sviluppo economico e la creazione di nuove imprese: Castrocielo (FR) – Monacato di Villa Eucheria Borgo di Fara in Sabina (spazi vari nel centro storico, RI) Priverno (LT) – Borgo di Fossanova Roma (RM) – Villa Torlonia Sutri (VT) – Villa Savorelli Velletri (RM) – Casa delle Culture e della Musica (ex Convento del Carmine) Progetti agevolabili Sarà sostenuto un Progetto per ciascun luogo della cultura da realizzarsi dal giugno 2027 all’agosto 2028, e che sia compatibile con le condizioni poste dal titolare del luogo della cultura messo a disposizione. Ciascun Progetto deve essere articolato in: interventi e attività volti a valorizzare e rendere maggiormente fruibile il luogo della cultura (mostre, installazioni, supporti digitali, altro) per l’intera durata di Progetto; la realizzazione di attività culturali aperte la pubblico già calendarizzate nella proposta per l’intera durata del Progetto; la realizzazione di attività culturali di natura temporanea (spettacoli, laboratori, corsi, altro), che possono essere calendarizzate con maggiore flessibilità e svolte in più edizioni a seconda del riscontro ottenuto nelle precedenti. Queste attività possono essere riservate a particolari target quali i giovani e le donne, con particolare riferimento alla formazione imprenditoriale nei settori culturali e creativi, e le PMI locali, specie le Microimprese e le associazioni culturali, con particolare riferimento alla promozione delle produzioni culturali, creative, tipiche e enogastronomiche. Il progetto deve individuare valore obiettivo in termini di utenti o partecipanti per ciascuna attività e comprendere un affidabile sistema di monitoraggio che consenta di rilevare i relativi dati a consuntivo. Contributo Il contributo è a fondo perduto (sovvenzione diretta in denaro) ed è concesso ai sensi dell’art. 53 (Aiuti per la cultura e la conservazione del patrimonio) del Reg. (UE) 651/2014, in particolare nella forma di aiuti al funzionamento (commi 5 e 7) per eventi artistici o culturali, spettacoli, festival, mostre e altre attività culturali analoghe ed eventualmente per quelle, di natura ancillare, riguardanti attività di educazione culturale e artistica (comma 2, lettere d ed e). Il contributo è determinato nella misura del deficit di finanziamento del Progetto, vale a dire la differenza tra le spese ammissibili e le entrate di qualsiasi natura imputabili al progetto, oltre ad un margine ragionevole. Le Entrate non possono essere inferiori al 20% delle spese ammissibili. Il margine ragionevole è stabilito nella somma del 7% delle spese ammissibili e del 10% del totale delle entrate. Il contributo per Progetto non può superare l’importo di 1 milione di euro. Le spese ammissibili da rendicontare sono quelle direttamente imputabili al Progetto sostenute alle normali condizioni di mercato nei confronti di fornitori e lavoratori indipendenti dall’impresa beneficiaria. I costi generali, amministrativi e indiretti sono riconosciuti nella misura forfettaria del 7% delle spese ammissibili da rendicontare. Tutte le movimentazioni finanziarie rilevanti devono essere effettuate mediante strumenti di pagamento tracciabili e transitare su un unico conto corrente esclusivamente dedicato al progetto. Il bilancio e il deficit di finanziamento preventivo è quello ritenuto congruo dalla Commissione di Valutazione sulla base della proposta progettuale, ed è asseverato a consuntivo da un Revisore Legale anche tramite riconciliazione con l’estratto conto del conto corrente dedicato. I Progetti possono prevedere anche attività commerciali, diverse da quelle previste alle lettere d) e e) del comma 2 dell’art. 53 del Reg. (UE) 651/2014, nella misura consentita dal titolare del luogo della cultura, e all’esclusivo fine di contribuire, con l’avanzo di gestione, al cofinanziamento del progetto. I relativi costi non sono pertanto ammissibili. Beneficiari I Beneficiari sono le PMI che alla data della domanda: sono iscritti al Registro delle Imprese Italiano, al Registro Unico Nazionale del Terzo Settore o al Registro delle Persone Giuridiche Private nazionale o della Regione Lazio. Possono tuttavia presentare Domanda anche soggetti iscritti in analoghi registri degli altri Stati Membri della UE che alla data della prima richiesta di erogazione dovranno risultare iscritti ai suddetti registri di diritto italiano; hanno almeno un bilancio depositato o, se non tenuti, almeno una dichiarazione dei redditi presentata; sono formalmente dotati di un Organo di Controllo. Nel caso di Progetti realizzati in forma aggregata tale requisito deve sussistere per il Beneficiario Mandatario e per i Beneficiari che dovessero realizzare anche attività commerciali; I Progetti possono essere realizzati in forma aggregata da un massimo di 5 PMI, che abbiano ciascuna tutti i requisiti previsti, tramite un ATI o ATS che può essere costituita anche dopo la concessione del contributo. Il beneficiario mandatario deve essere la PMI che sostiene la maggiore parte delle spese ammissibili. I Beneficiari devono avere le risorse e i meccanismi finanziari tali da garantire la realizzazione del Progetto agevolato, vale a dire: avere ricavi e proventi specifici per organizzazione di attività culturali, esposizioni ed eventi non inferiori a 2 milioni di euro (media dei migliori 3 degli ultimi 5 esercizi). In caso di aggregazione tale requisito deve essere posseduto, cumulativamente, da tutti i partecipanti significativi; presentare in sede di Domanda una lettera di disponibilità a rilasciare la Fideiussione a garanzia dell’anticipo, da parte di una banca o assicurazione con le caratteristiche previste. In caso di aggregazione tale lettera di disponibilità deve riguardare il Mandatario con riferimento al totale del contributo richiesto. I Beneficiari devono infine possedere i requisiti generali di ammissibilità, tra cui un DURC regolare alla Data della Domanda o regolarizzato a seguito della apposita comunicazione INPS e, nel caso di soggetti iscritti al Registro delle Imprese, possedere la cd. polizza catastrofale. Sono in ogni caso esclusi soggetti partecipati direttamente o indirettamente, per oltre il 25% delle quote o dei diritti di voto, da uno o più Enti Pubblici. Ciascuna PMI, anche quale Mandante, può presentare un unico Progetto riguardante esclusivamente un solo Luogo della Cultura. Presentazione delle domande Le richieste di contributo devono essere presentate esclusivamente on-line, tramite la piattaforma GeCoWEB Plus . Il formulario è disponibile on line per la compilazione e il caricamento degli allegati a partire dalle ore 12:00 del 20 ottobre 2026 . Le domande devono essere inviate dalle ore 12:00 del 3 novembre ed entro le ore 17:00 del 3 dicembre 2026 . Procedura di Selezione Prima di presentare Domanda ciascuna PMI proponente (almeno la Mandataria nel caso di forma associata) deve realizzare un sopralluogo presso il luogo della cultura e può presentare richieste di chiarimenti scritti,. Tali chiarimenti sono resi noti sulla pagina dedicata all’Avviso. Lazio Innova realizza l’istruttoria di ammissibilità formale e una apposita Commissione di Valutazione valuta la validità del progetto, sulla base dei seguenti criteri. Criter",
+      "testo_fonte": "Aperto martedì 13 Ottobre 2026 Documentazione Determinazione n. G13533 del 5 ottobre 2026 - Approvazione avviso pubblico Avviso pubblico Modulistica e istruzioni Estratto Pubblicato in GUUE Modello 1 - Proposta Progettuale Modello 1 - Istruzioni Uso di GeCoWEB PLus e documenti per la rendicontazione Schema Polizza Fideiussoria Allegato Polizza Fideiussoria - Dichiarazione Sostitutiva Fideiussore Luoghi della cultura - schede informative Determinazione n. G16978 del 30 novembre 2026 - Proroga del termine di presentazione delle domande e differimento al 1° giugno 2027 del termine di avvio delle attività culturali Il termine finale per l’invio delle Domande (art. 8 dell’Avviso pubblico) è prorogato alle ore 17:00 del 7 gennaio 2027; il termine di avvio delle attività culturali è differito al 1° giugno 2027 . Programma FESR Lazio 2021-2027 Obiettivo Strategico 1 – Europa più competitiva e intelligente Obiettivo Specifico 3 – Rafforzare la crescita sostenibile e la competitività delle PMI Obiettivi La Regione Lazio, attraverso il presente Avviso, intende promuovere l’utilizzo dei seguenti 6 luoghi della cultura per valorizzare la creatività come motore dello sviluppo economico e la creazione di nuove imprese: Castrocielo (FR) – Monacato di Villa Eucheria Borgo di Fara in Sabina (spazi vari nel centro storico, RI) Priverno (LT) – Borgo di Fossanova Roma (RM) – Villa Torlonia Sutri (VT) – Villa Savorelli Velletri (RM) – Casa delle Culture e della Musica (ex Convento del Carmine) Progetti agevolabili Sarà sostenuto un Progetto per ciascun luogo della cultura da realizzarsi dal giugno 2027 all’agosto 2028, e che sia compatibile con le condizioni poste dal titolare del luogo della cultura messo a disposizione. Ciascun Progetto deve essere articolato in: interventi e attività volti a valorizzare e rendere maggiormente fruibile il luogo della cultura (mostre, installazioni, supporti digitali, altro) per l’intera durata di Progetto; la realizzazione di attività culturali aperte la pubblico già calendarizzate nella proposta per l’intera durata del Progetto; la realizzazione di attività culturali di natura temporanea (spettacoli, laboratori, corsi, altro), che possono essere calendarizzate con maggiore flessibilità e svolte in più edizioni a seconda del riscontro ottenuto nelle precedenti. Queste attività possono essere riservate a particolari target quali i giovani e le donne, con particolare riferimento alla formazione imprenditoriale nei settori culturali e creativi, e le PMI locali, specie le Microimprese e le associazioni culturali, con particolare riferimento alla promozione delle produzioni culturali, creative, tipiche e enogastronomiche. Il progetto deve individuare valore obiettivo in termini di utenti o partecipanti per ciascuna attività e comprendere un affidabile sistema di monitoraggio che consenta di rilevare i relativi dati a consuntivo. Contributo Il contributo è a fondo perduto (sovvenzione diretta in denaro) ed è concesso ai sensi dell’art. 53 (Aiuti per la cultura e la conservazione del patrimonio) del Reg. (UE) 651/2014, in particolare nella forma di aiuti al funzionamento (commi 5 e 7) per eventi artistici o culturali, spettacoli, festival, mostre e altre attività culturali analoghe ed eventualmente per quelle, di natura ancillare, riguardanti attività di educazione culturale e artistica (comma 2, lettere d ed e). Il contributo è determinato nella misura del deficit di finanziamento del Progetto, vale a dire la differenza tra le spese ammissibili e le entrate di qualsiasi natura imputabili al progetto, oltre ad un margine ragionevole. Le Entrate non possono essere inferiori al 20% delle spese ammissibili. Il margine ragionevole è stabilito nella somma del 7% delle spese ammissibili e del 10% del totale delle entrate. Il contributo per Progetto non può superare l’importo di 1 milione di euro. Le spese ammissibili da rendicontare sono quelle direttamente imputabili al Progetto sostenute alle normali condizioni di mercato nei confronti di fornitori e lavoratori indipendenti dall’impresa beneficiaria. I costi generali, amministrativi e indiretti sono riconosciuti nella misura forfettaria del 7% delle spese ammissibili da rendicontare. Tutte le movimentazioni finanziarie rilevanti devono essere effettuate mediante strumenti di pagamento tracciabili e transitare su un unico conto corrente esclusivamente dedicato al progetto. Il bilancio e il deficit di finanziamento preventivo è quello ritenuto congruo dalla Commissione di Valutazione sulla base della proposta progettuale, ed è asseverato a consuntivo da un Revisore Legale anche tramite riconciliazione con l’estratto conto del conto corrente dedicato. I Progetti possono prevedere anche attività commerciali, diverse da quelle previste alle lettere d) e e) del comma 2 dell’art. 53 del Reg. (UE) 651/2014, nella misura consentita dal titolare del luogo della cultura, e all’esclusivo fine di contribuire, con l’avanzo di gestione, al cofinanziamento del progetto. I relativi costi non sono pertanto ammissibili. Beneficiari I Beneficiari sono le PMI che alla data della domanda: sono iscritti al Registro delle Imprese Italiano, al Registro Unico Nazionale del Terzo Settore o al Registro delle Persone Giuridiche Private nazionale o della Regione Lazio. Possono tuttavia presentare Domanda anche soggetti iscritti in analoghi registri degli altri Stati Membri della UE che alla data della prima richiesta di erogazione dovranno risultare iscritti ai suddetti registri di diritto italiano; hanno almeno un bilancio depositato o, se non tenuti, almeno una dichiarazione dei redditi presentata; sono formalmente dotati di un Organo di Controllo. Nel caso di Progetti realizzati in forma aggregata tale requisito deve sussistere per il Beneficiario Mandatario e per i Beneficiari che dovessero realizzare anche attività commerciali; I Progetti possono essere realizzati in forma aggregata da un massimo di 5 PMI, che abbiano ciascuna tutti i requisiti previsti, tramite un ATI o ATS che può essere costituita anche dopo la concessione del contributo. Il beneficiario mandatario deve essere la PMI che sostiene la maggiore parte delle spese ammissibili. I Beneficiari devono avere le risorse e i meccanismi finanziari tali da garantire la realizzazione del Progetto agevolato, vale a dire: avere ricavi e proventi specifici per organizzazione di attività culturali, esposizioni ed eventi non inferiori a 2 milioni di euro (media dei migliori 3 degli ultimi 5 esercizi). In caso di aggregazione tale requisito deve essere posseduto, cumulativamente, da tutti i partecipanti significativi; presentare in sede di Domanda una lettera di disponibilità a rilasciare la Fideiussione a garanzia dell’anticipo, da parte di una banca o assicurazione con le caratteristiche previste. In caso di aggregazione tale lettera di disponibilità deve riguardare il Mandatario con riferimento al totale del contributo richiesto. I Beneficiari devono infine possedere i requisiti generali di ammissibilità, tra cui un DURC regolare alla Data della Domanda o regolarizzato a seguito della apposita comunicazione INPS e, nel caso di soggetti iscritti al Registro delle Imprese, possedere la cd. polizza catastrofale. Sono in ogni caso esclusi soggetti partecipati direttamente o indirettamente, per oltre il 25% delle quote o dei diritti di voto, da uno o più Enti Pubblici. Ciascuna PMI, anche quale Mandante, può presentare un unico Progetto riguardante esclusivamente un solo Luogo della Cultura. Presentazione delle domande Le richieste di contributo devono essere presentate esclusivamente on-line, tramite la piattaforma GeCoWEB Plus . Il formulario è disponibile on line per la compilazione e il caricamento degli allegati a partire dalle ore 12:00 del 20 ottobre 2026 . Le domande devono essere inviate dalle ore 12:00 del 3 novembre ed entro le ore 17:00 del 7 gennaio 2027 (termine prorogato con Determinazione n. G16978 del 30 novembre 2026 ). Procedura di Selezione Prima di pre",
       "rilevanza": {
         "punteggio": 0,
         "stato": "parole_chiave",
@@ -623,7 +623,7 @@
       "ente": "Regione Lazio / Lazio Innova",
       "titolo": "Invest in Lazio – Business Opportunities",
       "url": "https://www.lazioeuropa.it/bandi/business-opportunities-manifestazione-dinteresse/",
-      "data_lettura": "2026-12-01",
+      "data_lettura": "2026-12-03",
       "scadenza": {
         "valore": "2026-12-28",
         "stato": "confermato",
@@ -674,7 +674,7 @@
       "ente": "Regione Lazio / Lazio Innova",
       "titolo": "Basket Bond Lazio",
       "url": "https://www.lazioeuropa.it/bandi/basket-bond-lazio/",
-      "data_lettura": "2026-12-01",
+      "data_lettura": "2026-12-03",
       "scadenza": {
         "valore": "2027-09-30",
         "stato": "confermato",
@@ -725,7 +725,7 @@
       "ente": "Regione Lazio / Lazio Innova",
       "titolo": "Investimenti nelle aziende agricole per la diversificazione in attività non agricole",
       "url": "https://www.lazioeuropa.it/bandi/investimenti-nelle-aziende-agricole-per-la-diversificazione-in-attivita-non-agricole/",
-      "data_lettura": "2026-12-01",
+      "data_lettura": "2026-12-03",
       "scadenza": {
         "valore": "2027-02-05",
         "stato": "confermato",
@@ -778,7 +778,7 @@
       "ente": "Regione Lazio / Lazio Innova",
       "titolo": "Sostituzione Veicoli Commerciali Inquinanti",
       "url": "https://www.lazioeuropa.it/bandi/sostituzione-veicoli-commerciali-inquinanti/",
-      "data_lettura": "2026-12-01",
+      "data_lettura": "2026-12-03",
       "scadenza": {
         "valore": "2026-12-31",
         "stato": "confermato",
@@ -831,7 +831,7 @@
       "ente": "Regione Lazio / Lazio Innova",
       "titolo": "Basket Bond Lazio – Contributo sui costi di emissione sostenuti dalle Pmi ammissibili",
       "url": "https://www.lazioeuropa.it/bandi/basket-bond-lazio-contributo-sui-costi-di-emissione-sostenuti-dalle-pmi-ammissibili/",
-      "data_lettura": "2026-12-01",
+      "data_lettura": "2026-12-03",
       "scadenza": {
         "valore": null,
         "stato": "non_presente",
@@ -882,7 +882,7 @@
       "ente": "Regione Lazio / Lazio Innova",
       "titolo": "Contributo di Libertà per le donne che hanno subito violenza",
       "url": "https://www.lazioeuropa.it/bandi/contributo-di-liberta-per-le-donne-che-hanno-subito-violenza/",
-      "data_lettura": "2026-12-01",
+      "data_lettura": "2026-12-03",
       "scadenza": {
         "valore": null,
         "stato": "da_verificare",
@@ -933,7 +933,7 @@
       "ente": "Regione Lazio / Lazio Innova",
       "titolo": "Misure per favorire l’inserimento lavorativo delle persone con disabilità",
       "url": "https://www.lazioeuropa.it/bandi/misure-per-favorire-linserimento-lavorativo-delle-persone-con-disabilita/",
-      "data_lettura": "2026-12-01",
+      "data_lettura": "2026-12-03",
       "scadenza": {
         "valore": "2027-02-26",
         "stato": "confermato",
@@ -984,7 +984,7 @@
       "ente": "Regione Lazio / Lazio Innova",
       "titolo": "Grande distribuzione, iniziative di sostegno alle donne vittime di violenza e ai loro figli minori",
       "url": "https://www.lazioeuropa.it/bandi/manifestazioni-di-interesse-a-realizzare-iniziative-di-sostegno-alle-donne-vittime-di-violenza-e-ai-loro-figli-minori/",
-      "data_lettura": "2026-12-01",
+      "data_lettura": "2026-12-03",
       "scadenza": {
         "valore": null,
         "stato": "non_presente",
@@ -1035,7 +1035,7 @@
       "ente": "Regione Lazio / Lazio Innova",
       "titolo": "Contributi di cui al Fondo di solidarietà per gli anziani vittime di truffe e furti",
       "url": "https://www.lazioeuropa.it/bandi/contributi-di-cui-al-fondo-di-solidarieta-per-gli-anziani-vittime-di-truffe-e-furti/",
-      "data_lettura": "2026-12-01",
+      "data_lettura": "2026-12-03",
       "scadenza": {
         "valore": null,
         "stato": "da_verificare",
@@ -1086,7 +1086,7 @@
       "ente": "Regione Lazio / Lazio Innova",
       "titolo": "Contributo di libertà per le donne che hanno intrapreso il percorso di fuoriuscita dalla violenza",
       "url": "https://www.lazioeuropa.it/bandi/contributo-di-liberta-per-le-donne-che-hanno-intrapreso-il-percorso-di-fuoriuscita-dalla-violenza/",
-      "data_lettura": "2026-12-01",
+      "data_lettura": "2026-12-03",
       "scadenza": {
         "valore": null,
         "stato": "da_verificare",
@@ -1137,7 +1137,7 @@
       "ente": "Regione Lazio / Lazio Innova",
       "titolo": "Indennizzi per il sostegno alle vittime di usura",
       "url": "https://www.lazioeuropa.it/bandi/avviso_pubblico_per_la_concessione_di_indennizzi_per_il_sostegno_alle_vittime_di_usura-869/",
-      "data_lettura": "2026-12-01",
+      "data_lettura": "2026-12-03",
       "scadenza": {
         "valore": null,
         "stato": "non_presente",
@@ -1188,7 +1188,7 @@
       "ente": "Regione Lazio / Lazio Innova",
       "titolo": "Credito d’imposta sisma",
       "url": "https://www.lazioeuropa.it/bandi/credito_dimposta_sisma-608/",
-      "data_lettura": "2026-12-01",
+      "data_lettura": "2026-12-03",
       "scadenza": {
         "valore": "2019-12-31",
         "stato": "confermato",
@@ -1239,7 +1239,7 @@
       "ente": "Regione Lazio / Lazio Innova",
       "titolo": "Finanziamenti a tasso agevolato a sostegno di percorsi di adozione internazionale avviati dalle famiglie",
       "url": "https://www.lazioeuropa.it/bandi/finanziamenti-a-tasso-agevolato-a-sostegno-di-percorsi-di-adozione-internazionale-avviati-dalle-famiglie/",
-      "data_lettura": "2026-12-01",
+      "data_lettura": "2026-12-03",
       "scadenza": {
         "valore": null,
         "stato": "da_verificare",
@@ -1290,7 +1290,7 @@
       "ente": "Regione Lazio / Lazio Innova",
       "titolo": "Piani Formativi per l’integrazione e il potenziamento degli interventi del PAR GOL (GOL 4 – II Edizione)",
       "url": "https://www.lazioeuropa.it/bandi/piani-formativi-per-lintegrazione-e-il-potenziamento-degli-interventi-del-par-gol-gol-4-ii-edizione/",
-      "data_lettura": "2026-12-01",
+      "data_lettura": "2026-12-03",
       "scadenza": {
         "valore": "2026-12-04",
         "stato": "confermato",
@@ -1340,7 +1340,7 @@
       "ente": "Regione Lazio / Lazio Innova",
       "titolo": "Attività di presa in carico della persona: manifestazioni di interesse per la sottoscrizione di convenzioni",
       "url": "https://www.lazioeuropa.it/bandi/attivita-di-presa-in-carico-della-persona-manifestazioni-di-interesse-per-la-sottoscrizione-di-convenzioni/",
-      "data_lettura": "2026-12-01",
+      "data_lettura": "2026-12-03",
       "scadenza": {
         "valore": null,
         "stato": "non_presente",
