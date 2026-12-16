@@ -467,7 +467,6 @@
         "foundation models",
         "data-driven science",
         "food quality sensors",
-        "time-lapse microscopy deep learning",
         "blood-brain barrier on chip"
       ],
       "apertura": "aperto",
@@ -1042,6 +1041,75 @@
       },
       "prima_visto": "2026-10-29",
       "iniziale": true
+    },
+    {
+      "canale": "Europa",
+      "ente": "Commissione europea (Funding & Tenders Portal)",
+      "titolo": "ERASMUS-EDU-2027-POL-EXP-CB: Capacity building for advisory and support services on evidence-based school improvement",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-pol-exp-cb",
+      "data_lettura": "2026-12-16",
+      "trovato_con": [
+        "organ-on-chip",
+        "tumor-on-chip",
+        "muscle-on-chip",
+        "blood-brain barrier on chip"
+      ],
+      "apertura": "aperto",
+      "scadenza": {
+        "valore": "2027-03-11",
+        "stato": "confermato",
+        "citazione": "2027-03-11T00:00:00.000+0000",
+        "motivo": null
+      },
+      "apertura_data": {
+        "valore": "2026-12-16",
+        "stato": "confermato",
+        "citazione": "startDate: 2026-12-16T00:00:00.000+0000",
+        "motivo": null
+      },
+      "tipo_azione": {
+        "valore": null,
+        "stato": "non_presente",
+        "citazione": null,
+        "motivo": "Il record del portale non indica il tipo di azione"
+      },
+      "durata": {
+        "valore": null,
+        "stato": "non_presente",
+        "citazione": null,
+        "motivo": "Durata non indicata nei campi dell'API: leggere la scheda del topic"
+      },
+      "budget": {
+        "valore": null,
+        "stato": "non_presente",
+        "citazione": null,
+        "motivo": "Estrazione del budget non ancora implementata"
+      },
+      "ammissibilita": {
+        "valore": null,
+        "stato": "non_presente",
+        "citazione": null,
+        "motivo": "Il record non dichiara l'ammissibilità: leggere le condizioni del topic"
+      },
+      "testo_fonte": "Scope: More information about this topic is available in the Call document for European policy experimentations - 1st Call (ERASMUS-EDU-2027-POL-EXP-CB). Capacity building for advisory and support services on evidence-based school improvement Capacity building for advisory and support services on evidence-based school improvement",
+      "rilevanza": {
+        "punteggio": 0,
+        "stato": "parole_chiave",
+        "motivazione": "Nessun termine dei temi nel testo. Bando su educazione e scuola (scienze sociali e umanistiche): l'IA è l'oggetto di studio. Punteggio limitato a 2.",
+        "temi": [],
+        "evidenze": [],
+        "destinatari": {
+          "valore": "non_indicato",
+          "citazione": null
+        },
+        "rubrica": "parole-chiave-31",
+        "ambiti": [],
+        "cancro": false,
+        "linee": [],
+        "ruolo": "supporto",
+        "contributi": []
+      },
+      "prima_visto": "2026-12-16"
     },
     {
       "canale": "Europa",
@@ -1796,11 +1864,9 @@
         "medical sensor",
         "AI medical devices",
         "in vitro diagnostics",
-        "tumor-on-chip",
         "multi-omics cancer",
         "multi-electrode array",
         "drug toxicity in vitro",
-        "muscle-on-chip",
         "medical imaging",
         "AI agriculture food",
         "gas sensors volatile organic compounds",
@@ -1882,8 +1948,7 @@
         "drug toxicity in vitro",
         "medical imaging",
         "AI agriculture food",
-        "gas sensors volatile organic compounds",
-        "food quality sensors"
+        "gas sensors volatile organic compounds"
       ],
       "apertura": "aperto",
       "scadenza": {
@@ -2359,78 +2424,6 @@
           "ambiente_acqua",
           "energia_mobilita"
         ],
-        "cancro": false,
-        "linee": [],
-        "ruolo": "supporto",
-        "contributi": []
-      },
-      "prima_visto": "2026-10-29",
-      "iniziale": true
-    },
-    {
-      "canale": "Europa",
-      "ente": "Commissione europea (Funding & Tenders Portal)",
-      "titolo": "CERV-2026-CITIZENS-REM-TRANSITION: Remembering democratic transitions, the (re-)building of democratic institutions, and strengthening society based on the rule of law, democracy, and fundamental rights.",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/cerv-2026-citizens-rem-transition",
-      "data_lettura": "2026-12-16",
-      "trovato_con": [
-        "organ-on-chip",
-        "point-of-care",
-        "tumor-on-chip",
-        "muscle-on-chip",
-        "cognitive load human-machine interaction",
-        "blood-brain barrier on chip"
-      ],
-      "apertura": "aperto",
-      "scadenza": {
-        "valore": "2027-02-24",
-        "stato": "confermato",
-        "citazione": "2027-02-24T00:00:00.000+0000",
-        "motivo": null
-      },
-      "apertura_data": {
-        "valore": "2026-10-21",
-        "stato": "confermato",
-        "citazione": "startDate: 2026-10-21T00:00:00.000+0000",
-        "motivo": null
-      },
-      "tipo_azione": {
-        "valore": null,
-        "stato": "non_presente",
-        "citazione": null,
-        "motivo": "Il record del portale non indica il tipo di azione"
-      },
-      "durata": {
-        "valore": null,
-        "stato": "non_presente",
-        "citazione": null,
-        "motivo": "Durata non indicata nei campi dell'API: leggere la scheda del topic"
-      },
-      "budget": {
-        "valore": null,
-        "stato": "non_presente",
-        "citazione": null,
-        "motivo": "Estrazione del budget non ancora implementata"
-      },
-      "ammissibilita": {
-        "valore": null,
-        "stato": "non_presente",
-        "citazione": null,
-        "motivo": "Il record non dichiara l'ammissibilità: leggere le condizioni del topic"
-      },
-      "testo_fonte": "Objective: 1. CERV-2026-CITIZENS-REM-TRANSITION - Remembering democratic transitions, the (re-)building of democratic institutions, and strengthening society based on the rule of law, democracy, and fundamental rights. The EU is a community of values, and all its Member States committed to respect the principles of democracy, the rule of law, and respect for fundamental rights . Europe's experiences in the 20th century demonstrates the need for resilient democracies and the need for people to actively engage in and protect democratic institutions and values. Historical experience such as in the 1920s and 1930s, when some European democracies went through particularly challenging times, are stark reminders of the importance to promote democracy, also in a historical perspective. Today, democracy faces several challenges, which underlined the need to strengthen public trust in democratic processes and institutions and to recall the importance of democracy in people’s daily life. Democratic transitions (defined as the transition from a non-democratic to a democratic system, a transition undertaken by several European countries before joining the EU) are not only political and legal processes but also societal transformations.The transition and consolidation of democracies through institutional and legal reforms have been essential. In addition, delivering justice to victims and affected communities after the fall of totalitarian and authoritarian regimes (including communist and fascist dictatorships) can aid in societal healing, bolster and reinforce resilience against present and future threats to democracies. Projects under this topic can focus on: The ongoing development and nurturing of democracies in the context of past transitions from authoritarian and totalitarian regimes (including communist and fascist dictatorships) across various European countries, reveals important lessons for defending and upholding EU values such as democracy, the rule of law, and fundamental rights. They can also reflect on both shared patterns and national specificities, while underlining the lasting impact of the totalitarian or authoritarian past, and how its difficult legacy continues to be remembered, interpreted, and engaged with today. Examining and giving visibility to acts of resistance and organised opposition to past totalitarian and authoritarian regimes, as part of the ongoing effort to nurture and protect democracy in the face of enduring and emerging challenges. Transition from authoritarian and totalitarian regimes (including communist and fascist dictatorships) towards democracy. Promoting remembrance and education about past events in which fundamental rights such as freedom of expression, assembly, thought, conscience, religion, and electoral rights were suppressed under past totalitarian and authoritarian regimes. These examples serve to reinforce the importance of protecting democratic values today, including the right to express dissenting opinions and ensuring a political space where opposition voices can be freely and safely heard. Exploring the means of historical justice, be it through trials, restitution or amnesty, and possibility still today to work on restorative justice. The elements described above to strengthen democracies, such as fighting foreign interference, including the manipulation and falsification of historical facts, strengthen citizen engagement, critical thinking, media literacy, and societal resilience, are closely related to the context of remembrance, as they help ensure that the dramatic events of the past are not repeated in contemporary Europe. For further information about the call and its conditions, please see the Call document . Remembering democratic transitions, the (re-)building of democratic institutions, and strengthening society based on the rule of law, democracy, and fundamental rights. Remembering democratic transitions, the (re-)building of democratic institutions, and strengthening society based on the rule of law, democracy, and fundamental rights.",
-      "rilevanza": {
-        "punteggio": 0,
-        "stato": "parole_chiave",
-        "motivazione": "Nessun termine dei temi nel testo.",
-        "temi": [],
-        "evidenze": [],
-        "destinatari": {
-          "valore": "non_indicato",
-          "citazione": null
-        },
-        "rubrica": "parole-chiave-31",
-        "ambiti": [],
         "cancro": false,
         "linee": [],
         "ruolo": "supporto",
@@ -8975,7 +8968,6 @@
         "electronic nose",
         "gas sensors volatile organic compounds",
         "breath analysis sensors",
-        "air quality sensors",
         "food quality sensors",
         "emotion recognition speech",
         "time-lapse microscopy deep learning",
@@ -10892,7 +10884,6 @@
       "data_lettura": "2026-12-16",
       "trovato_con": [
         "machine learning health data",
-        "AI medical devices",
         "digital twin health",
         "computational biology",
         "artificial intelligence research",
@@ -12299,6 +12290,98 @@
         "contributi": []
       },
       "prima_visto": "2026-11-24"
+    },
+    {
+      "canale": "Europa",
+      "ente": "Commissione europea (Funding & Tenders Portal)",
+      "titolo": "ERASMUS-EDU-2027-POL-EXP-T02-AI: ERASMUS-EDU-2027-POL-EXP-T02-AI— Artificial Intelligence (AI) in education — Testing scalable deployments of AI for personalised learning and formative assessment in compulsory education",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-pol-exp-t02-ai",
+      "data_lettura": "2026-12-16",
+      "trovato_con": [
+        "AI medical devices",
+        "in vitro diagnostics",
+        "drug toxicity in vitro",
+        "machine learning",
+        "deep learning",
+        "artificial intelligence research",
+        "generative AI",
+        "trustworthy AI",
+        "high-performance computing AI",
+        "AI agriculture food",
+        "AI cultural heritage",
+        "AI water environment climate",
+        "remote sensing machine learning",
+        "time-lapse microscopy deep learning",
+        "Alzheimer early diagnosis artificial intelligence",
+        "AI energy manufacturing"
+      ],
+      "apertura": "aperto",
+      "scadenza": {
+        "valore": "2027-03-11",
+        "stato": "confermato",
+        "citazione": "2027-03-11T00:00:00.000+0000",
+        "motivo": null
+      },
+      "apertura_data": {
+        "valore": "2026-12-16",
+        "stato": "confermato",
+        "citazione": "startDate: 2026-12-16T00:00:00.000+0000",
+        "motivo": null
+      },
+      "tipo_azione": {
+        "valore": null,
+        "stato": "non_presente",
+        "citazione": null,
+        "motivo": "Il record del portale non indica il tipo di azione"
+      },
+      "durata": {
+        "valore": null,
+        "stato": "non_presente",
+        "citazione": null,
+        "motivo": "Durata non indicata nei campi dell'API: leggere la scheda del topic"
+      },
+      "budget": {
+        "valore": null,
+        "stato": "non_presente",
+        "citazione": null,
+        "motivo": "Estrazione del budget non ancora implementata"
+      },
+      "ammissibilita": {
+        "valore": null,
+        "stato": "non_presente",
+        "citazione": null,
+        "motivo": "Il record non dichiara l'ammissibilità: leggere le condizioni del topic"
+      },
+      "testo_fonte": "Scope: More information about this topic is available in the Call document for European policy experimentations - 2nd Call (ERASMUS-EDU-2027-POL-EXP). ERASMUS-EDU-2027-POL-EXP-T02-AI— Artificial Intelligence (AI) in education — Testing scalable deployments of AI for personalised learning and formative assessment in compulsory education ERASMUS-EDU-2027-POL-EXP-T02- AI — Artificial Intelligence ( AI ) in education — Testing scalable deployments of AI for personalised learning and formative assessment in compulsory education",
+      "rilevanza": {
+        "punteggio": 7,
+        "stato": "parole_chiave",
+        "motivazione": "Trovati termini dei temi: ia_ricerca. Corrispondenza lessicale, non un giudizio sul contenuto.",
+        "temi": [
+          "ia_ricerca"
+        ],
+        "evidenze": [
+          "S-EDU-2027-POL-EXP-T02-AI: ERASMUS-EDU-2027-POL-EXP-T02-AI— Artificial Intelligence (AI) in education — Testing scalable deployments of AI for "
+        ],
+        "destinatari": {
+          "valore": "non_indicato",
+          "citazione": null
+        },
+        "rubrica": "parole-chiave-31",
+        "ambiti": [],
+        "cancro": false,
+        "linee": [
+          "ml"
+        ],
+        "ruolo": "supporto",
+        "contributi": [
+          {
+            "contributo": "IA e machine learning, valutazione di affidabilità e bias",
+            "citazione": "ERASMUS-EDU-2027-POL-EXP-T02-AI— Artificial Intelligence (AI) in education — Testing scalable deployments of AI for personalised learning and formative assessment in compulsory education ERASMUS-EDU-2027-POL-EXP-T02- AI — Artificial Intelligence ( AI ) in education — Testing scalable deployments of AI for personalised learning and formative assessment in compulsory education"
+          }
+        ]
+      },
+      "prima_visto": "2026-12-16"
     },
     {
       "canale": "Europa",
@@ -13884,7 +13967,6 @@
         "machine learning",
         "deep learning",
         "computer vision",
-        "digital twin construction buildings",
         "remote sensing machine learning",
         "brain-computer interface",
         "affective computing emotion recognition",
@@ -14051,6 +14133,7 @@
         "machine learning",
         "deep learning",
         "computer vision",
+        "digital twin construction buildings",
         "remote sensing machine learning",
         "brain-computer interface",
         "affective computing emotion recognition",
@@ -14781,80 +14864,6 @@
     {
       "canale": "Europa",
       "ente": "Commissione europea (Funding & Tenders Portal)",
-      "titolo": "HORIZON-CL5-2027-02-D3-30: Advancements in Direct Air Capture",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-30",
-      "data_lettura": "2026-12-16",
-      "trovato_con": [
-        "in vitro diagnostics",
-        "drug toxicity in vitro",
-        "new approach methodologies",
-        "consumer behaviour neuroscience",
-        "air quality sensors"
-      ],
-      "apertura": "aperto",
-      "scadenza": {
-        "valore": "2027-03-31",
-        "stato": "confermato",
-        "citazione": "2027-03-31T00:00:00.000+0000",
-        "motivo": null
-      },
-      "apertura_data": {
-        "valore": "2026-12-03",
-        "stato": "confermato",
-        "citazione": "startDate: 2026-12-03T00:00:00.000+0000",
-        "motivo": null
-      },
-      "tipo_azione": {
-        "valore": "Innovation Action (innovazione, vicina al mercato)",
-        "stato": "da_verificare",
-        "citazione": "HORIZON-IA",
-        "motivo": "Più tipi di azione nel record: verificare"
-      },
-      "durata": {
-        "valore": null,
-        "stato": "non_presente",
-        "citazione": null,
-        "motivo": "Durata non indicata nei campi dell'API: leggere la scheda del topic"
-      },
-      "budget": {
-        "valore": null,
-        "stato": "non_presente",
-        "citazione": null,
-        "motivo": "Estrazione del budget non ancora implementata"
-      },
-      "ammissibilita": {
-        "valore": null,
-        "stato": "non_presente",
-        "citazione": null,
-        "motivo": "Il record non dichiara l'ammissibilità: leggere le condizioni del topic"
-      },
-      "testo_fonte": "Expected Outcome: Project results are expected to contribute to the following outcome: Accelerating the commercial availability of Direct Air Capture technologies. Scope: Projects are expected to aim at scaling up existing technical solutions to at least the level of pilot demonstration in relevant environments (TRL 7 or higher). Projects are expected to demonstrate: Improving the cost efficiency of the capture and regeneration process, including Balance of Plant; Improving material performance and process designs (e.g. capture/desorption capacity and kinetics, durability, long-term stability in air); Potential for manufacturing and scale-up (recycling and reuse of materials); Flexible operation under intermittent or surplus renewable energy supply. Depending on the technology, other important issues to address are: Reducing energy use for sorbent/solvent regeneration; Alternative materials for - and approaches to - CO2 separation; Development and demonstration of materials in particular for DAC systems operating in cold temperatures or under humid conditions, or in areas with severe air pollution; Accuracy of simulated predictions compared to validation experiments; New designs for efficient, high-flux air contactors, optimised for maximum air contact. Projects must develop a comprehensive life cycle assessment to evaluate the environmental implications of the entire DAC system, from material extraction and use, energy use and greenhouse gas emissions through to end-of-life. The use of the European Research Infrastructure for CO2 Capture, Utilisation, Transport and Storage ECCSEL is encouraged but not mandatory. International cooperation with participating countries of the Mission Innovation Carbon Dioxide Removal Mission [1] is encouraged. Technology Readiness Level - Technology readiness level expected from completed projects Activities are expected to achieve TRL 7 by the end of the project – see General Annex B. Activities may start at any TRL. [1] Carbon Dioxide Removal – Mission Innovation (mission-innovation.net) Advancements in Direct Air Capture Advancements in Direct Air Capture",
-      "rilevanza": {
-        "punteggio": 0,
-        "stato": "parole_chiave",
-        "motivazione": "Nessun termine dei temi nel testo.",
-        "temi": [],
-        "evidenze": [],
-        "destinatari": {
-          "valore": "non_indicato",
-          "citazione": null
-        },
-        "rubrica": "parole-chiave-31",
-        "ambiti": [
-          "ambiente_acqua",
-          "energia_mobilita"
-        ],
-        "cancro": false,
-        "linee": [],
-        "ruolo": "supporto",
-        "contributi": []
-      },
-      "prima_visto": "2026-10-29",
-      "iniziale": true
-    },
-    {
-      "canale": "Europa",
-      "ente": "Commissione europea (Funding & Tenders Portal)",
       "titolo": "HORIZON-NATURE-2027-02-04: Innovative solutions to fight wildlife trafficking and to reduce invasion of invasive alien species",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-nature-2027-02-04",
       "data_lettura": "2026-12-16",
@@ -14917,6 +14926,80 @@
         "rubrica": "parole-chiave-31",
         "ambiti": [
           "ambiente_acqua"
+        ],
+        "cancro": false,
+        "linee": [],
+        "ruolo": "supporto",
+        "contributi": []
+      },
+      "prima_visto": "2026-10-29",
+      "iniziale": true
+    },
+    {
+      "canale": "Europa",
+      "ente": "Commissione europea (Funding & Tenders Portal)",
+      "titolo": "HORIZON-CL5-2027-02-D3-30: Advancements in Direct Air Capture",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-30",
+      "data_lettura": "2026-12-16",
+      "trovato_con": [
+        "in vitro diagnostics",
+        "drug toxicity in vitro",
+        "new approach methodologies",
+        "consumer behaviour neuroscience",
+        "air quality sensors"
+      ],
+      "apertura": "aperto",
+      "scadenza": {
+        "valore": "2027-03-31",
+        "stato": "confermato",
+        "citazione": "2027-03-31T00:00:00.000+0000",
+        "motivo": null
+      },
+      "apertura_data": {
+        "valore": "2026-12-03",
+        "stato": "confermato",
+        "citazione": "startDate: 2026-12-03T00:00:00.000+0000",
+        "motivo": null
+      },
+      "tipo_azione": {
+        "valore": "Innovation Action (innovazione, vicina al mercato)",
+        "stato": "da_verificare",
+        "citazione": "HORIZON-IA",
+        "motivo": "Più tipi di azione nel record: verificare"
+      },
+      "durata": {
+        "valore": null,
+        "stato": "non_presente",
+        "citazione": null,
+        "motivo": "Durata non indicata nei campi dell'API: leggere la scheda del topic"
+      },
+      "budget": {
+        "valore": null,
+        "stato": "non_presente",
+        "citazione": null,
+        "motivo": "Estrazione del budget non ancora implementata"
+      },
+      "ammissibilita": {
+        "valore": null,
+        "stato": "non_presente",
+        "citazione": null,
+        "motivo": "Il record non dichiara l'ammissibilità: leggere le condizioni del topic"
+      },
+      "testo_fonte": "Expected Outcome: Project results are expected to contribute to the following outcome: Accelerating the commercial availability of Direct Air Capture technologies. Scope: Projects are expected to aim at scaling up existing technical solutions to at least the level of pilot demonstration in relevant environments (TRL 7 or higher). Projects are expected to demonstrate: Improving the cost efficiency of the capture and regeneration process, including Balance of Plant; Improving material performance and process designs (e.g. capture/desorption capacity and kinetics, durability, long-term stability in air); Potential for manufacturing and scale-up (recycling and reuse of materials); Flexible operation under intermittent or surplus renewable energy supply. Depending on the technology, other important issues to address are: Reducing energy use for sorbent/solvent regeneration; Alternative materials for - and approaches to - CO2 separation; Development and demonstration of materials in particular for DAC systems operating in cold temperatures or under humid conditions, or in areas with severe air pollution; Accuracy of simulated predictions compared to validation experiments; New designs for efficient, high-flux air contactors, optimised for maximum air contact. Projects must develop a comprehensive life cycle assessment to evaluate the environmental implications of the entire DAC system, from material extraction and use, energy use and greenhouse gas emissions through to end-of-life. The use of the European Research Infrastructure for CO2 Capture, Utilisation, Transport and Storage ECCSEL is encouraged but not mandatory. International cooperation with participating countries of the Mission Innovation Carbon Dioxide Removal Mission [1] is encouraged. Technology Readiness Level - Technology readiness level expected from completed projects Activities are expected to achieve TRL 7 by the end of the project – see General Annex B. Activities may start at any TRL. [1] Carbon Dioxide Removal – Mission Innovation (mission-innovation.net) Advancements in Direct Air Capture Advancements in Direct Air Capture",
+      "rilevanza": {
+        "punteggio": 0,
+        "stato": "parole_chiave",
+        "motivazione": "Nessun termine dei temi nel testo.",
+        "temi": [],
+        "evidenze": [],
+        "destinatari": {
+          "valore": "non_indicato",
+          "citazione": null
+        },
+        "rubrica": "parole-chiave-31",
+        "ambiti": [
+          "ambiente_acqua",
+          "energia_mobilita"
         ],
         "cancro": false,
         "linee": [],
@@ -16047,7 +16130,6 @@
       "data_lettura": "2026-12-16",
       "trovato_con": [
         "in vitro diagnostics",
-        "drug toxicity in vitro",
         "digital twin construction buildings"
       ],
       "apertura": "in arrivo",
@@ -16191,76 +16273,6 @@
     {
       "canale": "Europa",
       "ente": "Commissione europea (Funding & Tenders Portal)",
-      "titolo": "HORIZON-CL3-2027-01-SSRI-03: Demand-led innovation in security",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl3-2027-01-ssri-03",
-      "data_lettura": "2026-12-16",
-      "trovato_con": [
-        "in vitro diagnostics",
-        "image analysis",
-        "data-driven science",
-        "blood-brain barrier on chip"
-      ],
-      "apertura": "in arrivo",
-      "scadenza": {
-        "valore": "2027-11-04",
-        "stato": "confermato",
-        "citazione": "2027-11-04T00:00:00.000+0000",
-        "motivo": null
-      },
-      "apertura_data": {
-        "valore": "2027-05-05",
-        "stato": "confermato",
-        "citazione": "startDate: 2027-05-05T00:00:00.000+0000",
-        "motivo": null
-      },
-      "tipo_azione": {
-        "valore": "Innovation Action (innovazione, vicina al mercato)",
-        "stato": "da_verificare",
-        "citazione": "HORIZON-IA",
-        "motivo": "Più tipi di azione nel record: verificare"
-      },
-      "durata": {
-        "valore": null,
-        "stato": "non_presente",
-        "citazione": null,
-        "motivo": "Durata non indicata nei campi dell'API: leggere la scheda del topic"
-      },
-      "budget": {
-        "valore": null,
-        "stato": "non_presente",
-        "citazione": null,
-        "motivo": "Estrazione del budget non ancora implementata"
-      },
-      "ammissibilita": {
-        "valore": null,
-        "stato": "non_presente",
-        "citazione": null,
-        "motivo": "Il record non dichiara l'ammissibilità: leggere le condizioni del topic"
-      },
-      "testo_fonte": "Expected Outcome: Project results are expected to contribute to some or all of the following expected outcomes: A community of EU civil security practitioners with common user/functional needs for innovative technology solutions is identified, supported by an industrial base, in particular SMEs and Startups, to access the public procurement market and scale up their business; Procurers facilitate the commercialisation of the innovative solutions developed by their successful suppliers by providing them with first customer references for the validation and first pilot deployment; Tested and validated capacity of EU technology and industrial base to develop and produce technology prototypes that are accessible and meet the diverse needs of the EU user community, regardless of their gender, age and ability; Improved delineation of the EU market (including demand and supply) for innovative civil security systems that can articulate alternative options for uptake in function of different industrialisation needs, commercialisation needs, acquisition needs, deployment needs and additional funding needs (beyond R&amp;I funding). Scope: As past experience shows that pre-commercial procurement opens up the procurement market for startups and enables the public sector to address societal challenges more effectively, public procurers should make more strategic use of PCP. Applicants are invited to submit proposals for PCP action to acquire Research and Development (R&amp;D) services and innovative civil security technology solutions. Proposals should demonstrate interest from a broader community of potential buyers, beyond the direct beneficiaries, who share similar needs and are open to jointly adopting the solutions developed, provided they are proven mature and operationally viable. The proposals are expected to include an analysis of the state of the art and market landscape, aligning research activities with identified needs and presenting a range of technical alternatives to address the challenge. Furthermore, to stimulate dialogue with the supply side, public procurers are required to organise proposals that should demonstrate sustainability of the action beyond the life of the project. The proposals should build on the outcomes of CSA projects funded under previous Horizon Europe work programmes aimed at creating Stronger grounds for pre-commercial procurement of innovative security technologies . The proposals should provide clear evidence to justify and de-risk the PCP action, demonstrating that the identified challenge is significant and necessitates a PCP action to mature certain technologies and compare alternatives. It should be shown that a consolidated group of practitioners and procurers with shared needs and requirements is committed to the PCP process, enabling informed decisions on future joint procurement of innovative solutions. Activities covered should include cooperation with policymakers to reinforce the national policy frameworks and mobilise substantial additional national budgets for PCP and innovation procurement in general beyond the scope of the project. The tender process to be followed is described in Annex H. Proposals should demonstrate commitment to exploiting project results beyond its conclusion, ensuring engagement with stakeholders and implementation of strategies for future uptake. Applicants should also clarify measures to ensure compliance with the principles of the EU Directive on public procurement, particularly those related to PCP. The required open market consultations should be completed in at least three EU Member States. Prior consultations conducted under previous CSA projects should be used, provided they ensured procurement viability and remain relevant to the current state of the art. Involvement of procurement decision makers is recommendable to ensure that end solution(s) are adopted by public buyers, increasing the societal impact of the related research activities. Therefore, procurers should declare in the proposal their interest to pursue deployment of solutions resulting from the PCP in case the PCP delivers successful solutions and indicate whether they will: Procure successful solution(s) as part of the PCP. Launch a separate follow-up procurement after the PCP to buy such type of solutions. Adopt successful solutions without the need to procure them (e.g. in case of open-source solutions). Foresee financial or regulatory incentives for others to adopt successful solutions (e.g. in case the final end-users of the solutions are not the procurers but for example citizens). In these four cases, the procurers can implement the project as a fast-track PCP [1] . In the first case, the procurers should foresee the budget in the proposal to purchase at least one solution during the PCP. In the second case, the procurers should include in the proposal a deliverable that prepares the follow-up procurement to purchase such type of solution(s) after the PCP. In the first and third case, the procurers should foresee sufficient time during the project to deploy and validate that the solutions function well after installation. In the fourth case, the procurers can use financial support to third parties to provide financial incentives to final end-users that are not part of the consortium (e.g. citizens) to adopt the solutions, including costly hardware components, with a maximum budget of EUR 100.000. Applicants should propose an implementation of the project that includes: A minimal preparation stage dedicated to finalising the tendering documents package for a PCP call for tenders based on the technical input, and to define clear verification and validation procedures, methods and tools for the evaluation of the prototypes to be developed throughout the PCP phases. Moreover, to ensure the sustainability and uptake of the developed solutions, proposals should outline clear plans for post-PCP activities. As outlined in the general annexes of the Horizon Europe Work Programme 2026-2027, the topic allows public buyers to use the fast-track PCP option (e.g. 2 instead of 3 phases) when they commit to buying or deploying the resulting solutions after the PCP. However, if such a commitment is not yet in place at the proposal stage, the call expects proposers to include a deliverable outlining concrete activities to prepare the ground for follow-up deployment or procurement after the PCP. Launching the call for tenders for research and development services. The call for tenders should envisage a competitive development composed of different phases that would lead to at least 2 prototypes from 2 different providers to be validated in real operational environment at the end of the PCP cycle; Conducting the competitive development of the prototypes following the PCP principles including a design phase, an integration and technical verification phase and a validation in real operational environment phase. In evaluating the proposals and the results of the PCP phases, the applicants should consider technical merit, feasibility and commercial potential of proposed research efforts. Consolidating the results of the evaluation of the developed prototypes, extracting conclusions and recommendations from the validation process, and defining a strategy for a potential uptake of solutions inspired in the PCP outcomes, including a complete technical specification of the envisaged solutions and standardisation needs and/or proposals. This strategy should consider joint-cross border procurement schemes and exploit synergies with other EU and national non-research funds. Applicants are expected to maximise the visibility of the project outcomes to the wide community of potential EU public buyers. Liaison with other civil security communities beyond those addressed by the project is encouraged in order to assess the possible reuse and extensibility of the identified solutions to different domains. Finally, proposals are expected to ad",
-      "rilevanza": {
-        "punteggio": 0,
-        "stato": "parole_chiave",
-        "motivazione": "Nessun termine dei temi nel testo.",
-        "temi": [],
-        "evidenze": [],
-        "destinatari": {
-          "valore": "non_indicato",
-          "citazione": null
-        },
-        "rubrica": "parole-chiave-31",
-        "ambiti": [],
-        "cancro": false,
-        "linee": [],
-        "ruolo": "supporto",
-        "contributi": []
-      },
-      "prima_visto": "2026-10-29",
-      "iniziale": true
-    },
-    {
-      "canale": "Europa",
-      "ente": "Commissione europea (Funding & Tenders Portal)",
       "titolo": "HORIZON-CL2-2027-01-HERITAGE-05: Re-imagining the creative economy: the interplay between the cultural and creative sectors and industries and the social economy",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl2-2027-01-heritage-05",
       "data_lettura": "2026-12-16",
@@ -16322,6 +16334,76 @@
         "ambiti": [
           "energia_mobilita"
         ],
+        "cancro": false,
+        "linee": [],
+        "ruolo": "supporto",
+        "contributi": []
+      },
+      "prima_visto": "2026-10-29",
+      "iniziale": true
+    },
+    {
+      "canale": "Europa",
+      "ente": "Commissione europea (Funding & Tenders Portal)",
+      "titolo": "HORIZON-CL3-2027-01-SSRI-03: Demand-led innovation in security",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl3-2027-01-ssri-03",
+      "data_lettura": "2026-12-16",
+      "trovato_con": [
+        "in vitro diagnostics",
+        "image analysis",
+        "data-driven science",
+        "blood-brain barrier on chip"
+      ],
+      "apertura": "in arrivo",
+      "scadenza": {
+        "valore": "2027-11-04",
+        "stato": "confermato",
+        "citazione": "2027-11-04T00:00:00.000+0000",
+        "motivo": null
+      },
+      "apertura_data": {
+        "valore": "2027-05-05",
+        "stato": "confermato",
+        "citazione": "startDate: 2027-05-05T00:00:00.000+0000",
+        "motivo": null
+      },
+      "tipo_azione": {
+        "valore": "Innovation Action (innovazione, vicina al mercato)",
+        "stato": "da_verificare",
+        "citazione": "HORIZON-IA",
+        "motivo": "Più tipi di azione nel record: verificare"
+      },
+      "durata": {
+        "valore": null,
+        "stato": "non_presente",
+        "citazione": null,
+        "motivo": "Durata non indicata nei campi dell'API: leggere la scheda del topic"
+      },
+      "budget": {
+        "valore": null,
+        "stato": "non_presente",
+        "citazione": null,
+        "motivo": "Estrazione del budget non ancora implementata"
+      },
+      "ammissibilita": {
+        "valore": null,
+        "stato": "non_presente",
+        "citazione": null,
+        "motivo": "Il record non dichiara l'ammissibilità: leggere le condizioni del topic"
+      },
+      "testo_fonte": "Expected Outcome: Project results are expected to contribute to some or all of the following expected outcomes: A community of EU civil security practitioners with common user/functional needs for innovative technology solutions is identified, supported by an industrial base, in particular SMEs and Startups, to access the public procurement market and scale up their business; Procurers facilitate the commercialisation of the innovative solutions developed by their successful suppliers by providing them with first customer references for the validation and first pilot deployment; Tested and validated capacity of EU technology and industrial base to develop and produce technology prototypes that are accessible and meet the diverse needs of the EU user community, regardless of their gender, age and ability; Improved delineation of the EU market (including demand and supply) for innovative civil security systems that can articulate alternative options for uptake in function of different industrialisation needs, commercialisation needs, acquisition needs, deployment needs and additional funding needs (beyond R&amp;I funding). Scope: As past experience shows that pre-commercial procurement opens up the procurement market for startups and enables the public sector to address societal challenges more effectively, public procurers should make more strategic use of PCP. Applicants are invited to submit proposals for PCP action to acquire Research and Development (R&amp;D) services and innovative civil security technology solutions. Proposals should demonstrate interest from a broader community of potential buyers, beyond the direct beneficiaries, who share similar needs and are open to jointly adopting the solutions developed, provided they are proven mature and operationally viable. The proposals are expected to include an analysis of the state of the art and market landscape, aligning research activities with identified needs and presenting a range of technical alternatives to address the challenge. Furthermore, to stimulate dialogue with the supply side, public procurers are required to organise proposals that should demonstrate sustainability of the action beyond the life of the project. The proposals should build on the outcomes of CSA projects funded under previous Horizon Europe work programmes aimed at creating Stronger grounds for pre-commercial procurement of innovative security technologies . The proposals should provide clear evidence to justify and de-risk the PCP action, demonstrating that the identified challenge is significant and necessitates a PCP action to mature certain technologies and compare alternatives. It should be shown that a consolidated group of practitioners and procurers with shared needs and requirements is committed to the PCP process, enabling informed decisions on future joint procurement of innovative solutions. Activities covered should include cooperation with policymakers to reinforce the national policy frameworks and mobilise substantial additional national budgets for PCP and innovation procurement in general beyond the scope of the project. The tender process to be followed is described in Annex H. Proposals should demonstrate commitment to exploiting project results beyond its conclusion, ensuring engagement with stakeholders and implementation of strategies for future uptake. Applicants should also clarify measures to ensure compliance with the principles of the EU Directive on public procurement, particularly those related to PCP. The required open market consultations should be completed in at least three EU Member States. Prior consultations conducted under previous CSA projects should be used, provided they ensured procurement viability and remain relevant to the current state of the art. Involvement of procurement decision makers is recommendable to ensure that end solution(s) are adopted by public buyers, increasing the societal impact of the related research activities. Therefore, procurers should declare in the proposal their interest to pursue deployment of solutions resulting from the PCP in case the PCP delivers successful solutions and indicate whether they will: Procure successful solution(s) as part of the PCP. Launch a separate follow-up procurement after the PCP to buy such type of solutions. Adopt successful solutions without the need to procure them (e.g. in case of open-source solutions). Foresee financial or regulatory incentives for others to adopt successful solutions (e.g. in case the final end-users of the solutions are not the procurers but for example citizens). In these four cases, the procurers can implement the project as a fast-track PCP [1] . In the first case, the procurers should foresee the budget in the proposal to purchase at least one solution during the PCP. In the second case, the procurers should include in the proposal a deliverable that prepares the follow-up procurement to purchase such type of solution(s) after the PCP. In the first and third case, the procurers should foresee sufficient time during the project to deploy and validate that the solutions function well after installation. In the fourth case, the procurers can use financial support to third parties to provide financial incentives to final end-users that are not part of the consortium (e.g. citizens) to adopt the solutions, including costly hardware components, with a maximum budget of EUR 100.000. Applicants should propose an implementation of the project that includes: A minimal preparation stage dedicated to finalising the tendering documents package for a PCP call for tenders based on the technical input, and to define clear verification and validation procedures, methods and tools for the evaluation of the prototypes to be developed throughout the PCP phases. Moreover, to ensure the sustainability and uptake of the developed solutions, proposals should outline clear plans for post-PCP activities. As outlined in the general annexes of the Horizon Europe Work Programme 2026-2027, the topic allows public buyers to use the fast-track PCP option (e.g. 2 instead of 3 phases) when they commit to buying or deploying the resulting solutions after the PCP. However, if such a commitment is not yet in place at the proposal stage, the call expects proposers to include a deliverable outlining concrete activities to prepare the ground for follow-up deployment or procurement after the PCP. Launching the call for tenders for research and development services. The call for tenders should envisage a competitive development composed of different phases that would lead to at least 2 prototypes from 2 different providers to be validated in real operational environment at the end of the PCP cycle; Conducting the competitive development of the prototypes following the PCP principles including a design phase, an integration and technical verification phase and a validation in real operational environment phase. In evaluating the proposals and the results of the PCP phases, the applicants should consider technical merit, feasibility and commercial potential of proposed research efforts. Consolidating the results of the evaluation of the developed prototypes, extracting conclusions and recommendations from the validation process, and defining a strategy for a potential uptake of solutions inspired in the PCP outcomes, including a complete technical specification of the envisaged solutions and standardisation needs and/or proposals. This strategy should consider joint-cross border procurement schemes and exploit synergies with other EU and national non-research funds. Applicants are expected to maximise the visibility of the project outcomes to the wide community of potential EU public buyers. Liaison with other civil security communities beyond those addressed by the project is encouraged in order to assess the possible reuse and extensibility of the identified solutions to different domains. Finally, proposals are expected to ad",
+      "rilevanza": {
+        "punteggio": 0,
+        "stato": "parole_chiave",
+        "motivazione": "Nessun termine dei temi nel testo.",
+        "temi": [],
+        "evidenze": [],
+        "destinatari": {
+          "valore": "non_indicato",
+          "citazione": null
+        },
+        "rubrica": "parole-chiave-31",
+        "ambiti": [],
         "cancro": false,
         "linee": [],
         "ruolo": "supporto",
@@ -17310,6 +17392,76 @@
         "motivo": "Il record non dichiara l'ammissibilità: leggere le condizioni del topic"
       },
       "testo_fonte": "Objective: 3. Strengthening the remembrance of the Holocaust, acts of genocide, war crimes and crimes against humanity to strengthen democracy in the EU. Projects under this topic should focus on the non-Jewish victims of the Holocaust as well as other genocides, war crimes and crimes against humanity of the 20 th century’s Europe. Projects under this topic should NOT address the Holocaust against Jewish people which are covered by Topic 2. CERV-2026-CITIZENS-REM-GENCRIME-2 - Priority 2: Strengthening the remembrance of LGBTIQ+ victims and other victims Projects under this priority should not address projects focusing on the remembrance of Roma victims (Projects focussing on the remembrance of Roma victims should apply under Priority 1 ). Europe’s 20th century was marked by horrific crimes, genocides, war crimes and crimes against humanity as well as the crimes committed under authoritarian and totalitarian regimes, including those of communist and fascist dictatorships. The remembrance of these gravest crimes committed on European soil plays a critical role in upholding these values. Despite growing efforts to preserve the memory of the victims of these crimes, the experiences of many groups remain overlooked, marginalised or insufficiently recognised in public memory. This includes, among others, LGBTIQ+ people and other communities targeted on the basis of their identity, beliefs or perceived social status. Throughout history, LGBTIQ+ people have faced systemic persecution under a wide range of political and social regimes, often shaped by prevailing religious, cultural, and legal norms. Under the Nazi regime, it is estimated that 50000 gay and bisexual men were subject to ‘severe jail sentences in brutal conditions’, with around 10-15000 being sent to concentration camps. Lesbian women, transgender people, and others whose identities did not conform to Nazi ideals of gender and sexuality also faced surveillance, discrimination, violence, and social exclusion, with their experiences largely unrecognized for decades. As a result, the history of LGBTIQ+ persons in Europe is marked by both struggle and resilience. The preservation and recognition of LGBTIQ+ history and memory are essential to building an inclusive European identity rooted in dignity, diversity, and human rights. Remembering and recognising these atrocities is essential to restore justice as underlined in the LGBTIQ+ equality strategy 2026-2030. Greater awareness of all these histories contributes to a more comprehensive understanding of the causes, mechanisms and consequences of mass atrocities and contributes not only to preventing their recurrence but also to reinforcing democratic resilience, fostering civic engagement, and building a common European culture of remembrance. Projects under this topic could focus on: Addressing how genocides, war crimes and crimes against humanity were organised, which actors were involved and how they were committed, the roles of collaborators, perpetrators and bystanders. Finding new ways of remembering, educating and teaching about these crimes to protect society against resurging threats of hatred. They can include artistic work on memory projects, as well as stimulating memory activism. These new methods should be inclusive, where applicable participatory and create an enabling learning environment. Fostering awareness raising, mutual learning or training activities that accurately reflect the persecution of LGBTIQ+ people, and other minorities throughout history. Countering historical falsification and memory competition related to the persecution of LGBTIQ+ people, genocides, war crimes and crimes against humanity, especially among Europeans that shared a common history but have divergent views on their common past. Fostering awareness raising, mutual learning or training activities that accurately reflect the persecution of LGBTIQ+ people, and other minorities under the Nazi regime while countering denial, distortion, trivialization, and especially false comparisons. Addressing divergent and opposite national historical narratives, on regional basis, of these darkest hours of Europe history and other negative common shared historical events. Digitalising historical material and testimonies of witnesses for education and training purposes. For further information about the call and its conditions, please see the Call document . Strengthening the remembrance of LGBTIQ+ victims and other victims Strengthening the remembrance of LGBTIQ+ victims and other victims",
+      "rilevanza": {
+        "punteggio": 0,
+        "stato": "parole_chiave",
+        "motivazione": "Nessun termine dei temi nel testo.",
+        "temi": [],
+        "evidenze": [],
+        "destinatari": {
+          "valore": "non_indicato",
+          "citazione": null
+        },
+        "rubrica": "parole-chiave-31",
+        "ambiti": [],
+        "cancro": false,
+        "linee": [],
+        "ruolo": "supporto",
+        "contributi": []
+      },
+      "prima_visto": "2026-10-29",
+      "iniziale": true
+    },
+    {
+      "canale": "Europa",
+      "ente": "Commissione europea (Funding & Tenders Portal)",
+      "titolo": "CERV-2026-CITIZENS-REM-TRANSITION: Remembering democratic transitions, the (re-)building of democratic institutions, and strengthening society based on the rule of law, democracy, and fundamental rights.",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/cerv-2026-citizens-rem-transition",
+      "data_lettura": "2026-12-16",
+      "trovato_con": [
+        "point-of-care",
+        "tumor-on-chip",
+        "muscle-on-chip",
+        "cognitive load human-machine interaction"
+      ],
+      "apertura": "aperto",
+      "scadenza": {
+        "valore": "2027-02-24",
+        "stato": "confermato",
+        "citazione": "2027-02-24T00:00:00.000+0000",
+        "motivo": null
+      },
+      "apertura_data": {
+        "valore": "2026-10-21",
+        "stato": "confermato",
+        "citazione": "startDate: 2026-10-21T00:00:00.000+0000",
+        "motivo": null
+      },
+      "tipo_azione": {
+        "valore": null,
+        "stato": "non_presente",
+        "citazione": null,
+        "motivo": "Il record del portale non indica il tipo di azione"
+      },
+      "durata": {
+        "valore": null,
+        "stato": "non_presente",
+        "citazione": null,
+        "motivo": "Durata non indicata nei campi dell'API: leggere la scheda del topic"
+      },
+      "budget": {
+        "valore": null,
+        "stato": "non_presente",
+        "citazione": null,
+        "motivo": "Estrazione del budget non ancora implementata"
+      },
+      "ammissibilita": {
+        "valore": null,
+        "stato": "non_presente",
+        "citazione": null,
+        "motivo": "Il record non dichiara l'ammissibilità: leggere le condizioni del topic"
+      },
+      "testo_fonte": "Objective: 1. CERV-2026-CITIZENS-REM-TRANSITION - Remembering democratic transitions, the (re-)building of democratic institutions, and strengthening society based on the rule of law, democracy, and fundamental rights. The EU is a community of values, and all its Member States committed to respect the principles of democracy, the rule of law, and respect for fundamental rights . Europe's experiences in the 20th century demonstrates the need for resilient democracies and the need for people to actively engage in and protect democratic institutions and values. Historical experience such as in the 1920s and 1930s, when some European democracies went through particularly challenging times, are stark reminders of the importance to promote democracy, also in a historical perspective. Today, democracy faces several challenges, which underlined the need to strengthen public trust in democratic processes and institutions and to recall the importance of democracy in people’s daily life. Democratic transitions (defined as the transition from a non-democratic to a democratic system, a transition undertaken by several European countries before joining the EU) are not only political and legal processes but also societal transformations.The transition and consolidation of democracies through institutional and legal reforms have been essential. In addition, delivering justice to victims and affected communities after the fall of totalitarian and authoritarian regimes (including communist and fascist dictatorships) can aid in societal healing, bolster and reinforce resilience against present and future threats to democracies. Projects under this topic can focus on: The ongoing development and nurturing of democracies in the context of past transitions from authoritarian and totalitarian regimes (including communist and fascist dictatorships) across various European countries, reveals important lessons for defending and upholding EU values such as democracy, the rule of law, and fundamental rights. They can also reflect on both shared patterns and national specificities, while underlining the lasting impact of the totalitarian or authoritarian past, and how its difficult legacy continues to be remembered, interpreted, and engaged with today. Examining and giving visibility to acts of resistance and organised opposition to past totalitarian and authoritarian regimes, as part of the ongoing effort to nurture and protect democracy in the face of enduring and emerging challenges. Transition from authoritarian and totalitarian regimes (including communist and fascist dictatorships) towards democracy. Promoting remembrance and education about past events in which fundamental rights such as freedom of expression, assembly, thought, conscience, religion, and electoral rights were suppressed under past totalitarian and authoritarian regimes. These examples serve to reinforce the importance of protecting democratic values today, including the right to express dissenting opinions and ensuring a political space where opposition voices can be freely and safely heard. Exploring the means of historical justice, be it through trials, restitution or amnesty, and possibility still today to work on restorative justice. The elements described above to strengthen democracies, such as fighting foreign interference, including the manipulation and falsification of historical facts, strengthen citizen engagement, critical thinking, media literacy, and societal resilience, are closely related to the context of remembrance, as they help ensure that the dramatic events of the past are not repeated in contemporary Europe. For further information about the call and its conditions, please see the Call document . Remembering democratic transitions, the (re-)building of democratic institutions, and strengthening society based on the rule of law, democracy, and fundamental rights. Remembering democratic transitions, the (re-)building of democratic institutions, and strengthening society based on the rule of law, democracy, and fundamental rights.",
       "rilevanza": {
         "punteggio": 0,
         "stato": "parole_chiave",
@@ -21163,78 +21315,6 @@
     {
       "canale": "Europa",
       "ente": "Commissione europea (Funding & Tenders Portal)",
-      "titolo": "HORIZON-WIDERA-2027-05-ERA-03: Pillar III: Science comes to town 2029",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-widera-2027-05-era-03",
-      "data_lettura": "2026-12-16",
-      "trovato_con": [
-        "new approach methodologies",
-        "trustworthy AI",
-        "data-driven science",
-        "affective computing emotion recognition",
-        "emotion recognition speech",
-        "pattern recognition sensors"
-      ],
-      "apertura": "aperto",
-      "scadenza": {
-        "valore": "2027-03-11",
-        "stato": "confermato",
-        "citazione": "2027-03-11T00:00:00.000+0000",
-        "motivo": null
-      },
-      "apertura_data": {
-        "valore": "2026-12-08",
-        "stato": "confermato",
-        "citazione": "startDate: 2026-12-08T00:00:00.000+0000",
-        "motivo": null
-      },
-      "tipo_azione": {
-        "valore": "Coordination and Support Action (reti, coordinamento, supporto)",
-        "stato": "da_verificare",
-        "citazione": "HORIZON-CSA",
-        "motivo": "Più tipi di azione nel record: verificare"
-      },
-      "durata": {
-        "valore": "30 months",
-        "stato": "confermato",
-        "citazione": "duration of the project is between 24 and 30 months",
-        "motivo": null
-      },
-      "budget": {
-        "valore": null,
-        "stato": "non_presente",
-        "citazione": null,
-        "motivo": "Estrazione del budget non ancora implementata"
-      },
-      "ammissibilita": {
-        "valore": null,
-        "stato": "non_presente",
-        "citazione": null,
-        "motivo": "Il record non dichiara l'ammissibilità: leggere le condizioni del topic"
-      },
-      "testo_fonte": "Expected Outcome: The successful proposal will deliver on the impact “Increased alignment of research with society’s needs, expectations and values”. Project results are expected to contribute to all of the following expected outcomes: Strengthened capacity, networks and involvement of the participating cities in science communication and citizen engagement in science; More informed, evidence-based policymaking and increased public engagement through inclusive and participatory discussions and debates on science and R&amp;I policy; Improved attractiveness of diverse careers in R&amp;I for younger generations. Scope: This topic supports a small group of cities in organising and hosting a joint 1-year programme “Science comes to town 2029”. The programme should have a robust concept and brand focusing on connecting citizens and science while involving all relevant stakeholders (e.g., researchers, research funders, policymakers, publishers, citizens, civil society organisations, and business community). Various events and activities should be organised, highlighting the latest R&amp;I developments and their contribution to society (including projects supported by national/regional/EU funds). Applicants should experiment with novel formats that are inclusive and participatory and engage diverse age and social groups at local, regional, and European levels. In project activities, particular attention should be paid to promoting inclusive gender equality and addressing gender-specific challenges. Special emphasis should be placed on exploring and supporting citizen science to promote both science education and multiple forms of public engagement with science. In addition, the programme of activities should include the following two components: EUCYS (European Union Contest for Young Scientists): science competition, awarding prizes and awards, for 14- to 20-year-olds who are first prize winners of national science contests for school science projects. EU TalentOn (European Union Contest for Early Career Researchers): science competition, awarding prizes and awards, bringing together at least 100 early-career researchers, 21-35 of age, to work on scientific solutions to societal challenges. The 2029 editions of EUCYS and EU TalentOn will take place in the third quarter of 2029, customarily in September [1] . Applicants are encouraged to establish synergies with the European Researchers’ Night and the Researchers at School initiative, funded by Marie Skłodowska-Curie Actions [2] . Programmed activities should create a link with the preceding [3] and subsequent edition of “Science comes to town”, fostering cohesion and growth of the initiative. The programme should take place in a minimum of 3 and maximum of 6 cities located in at least 3 different Members States and/or Associated Countries, with the majority located in Member States. The consortium can include organisations that can represent the host cities and/or join them in designing and implementing the project activities. Local partners that provide a connection to R&amp;I should be included. Applicants should provide commitment letters from the public authorities of each participating city, signed by the highest authorities (such as the mayor or equivalent city governance representative), demonstrating strong commitment for the activities included in the proposal. The proposal should clearly explain how the city will contribute to the initiative and outline its specific roles, resources, and support. Proposals should demonstrate the consortium’s ability to mobilise substantial resources beyond the Union contribution, including monetary or in-kind sponsorships, to support and expand the planned activities. Applicants may choose to further increase the impact and added value by incorporating additional events and activities, financed by other resources, by engaging ‘satellite’ cities to reach more communities. The consortium will report on the implementation of the planned activities and events not covered by the grant but will not report or declare the related costs, in order to limit administrative effort. Proposals should include the overall concept for the programmed activities, detailing the focus and scope of activities, the outreach strategy, and the contribution to the long-term vision for the cities, while specifying clearly: a) events (including EUCYS and EU TalentOn) and activities (e.g., overall coordination and communication activities) that will be funded partially or fully by the Union contribution; b) activities and events that will be financed by the participating cities, ‘satellite’ cities, sponsorship and other resources (i.e., activities not funded by the Union contribution). Proposals should present a breakdown of all additional resources. Annexes should be used only for commitment letters, not for extra budget related details. The consortium will submit a detailed draft programme of activities for approval by the granting authority, no later than three months prior to the official programme launch. The financial support to third parties can only be provided in the form of prizes to the total amount of €70 000 for EUCYS and €100 000 for EU TalentOn. The expected duration of the project is between 24 and 30 months. [1] More information can be found on the contest websites (see also specific organisational aspects in the respective background notes), https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/eucys_en ; https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/eu-talenton_en . [2] https://marie-sklodowska-curie-actions.ec.europa.eu/actions/msca-citizens . [3] See “Science comes to town 2028” in WIDERA work programme 2026-2027. Pillar III: Science comes to town 2029 Pillar III: Science comes to town 2029",
-      "rilevanza": {
-        "punteggio": 0,
-        "stato": "parole_chiave",
-        "motivazione": "Nessun termine dei temi nel testo.",
-        "temi": [],
-        "evidenze": [],
-        "destinatari": {
-          "valore": "non_indicato",
-          "citazione": null
-        },
-        "rubrica": "parole-chiave-31",
-        "ambiti": [],
-        "cancro": false,
-        "linee": [],
-        "ruolo": "supporto",
-        "contributi": []
-      },
-      "prima_visto": "2026-10-29",
-      "iniziale": true
-    },
-    {
-      "canale": "Europa",
-      "ente": "Commissione europea (Funding & Tenders Portal)",
       "titolo": "HORIZON-WIDERA-2027-05-ERA-04: Pillar III: Promoting public engagement in R&I and scientific literacy",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-widera-2027-05-era-04",
       "data_lettura": "2026-12-16",
@@ -21311,10 +21391,8 @@
       "data_lettura": "2026-12-16",
       "trovato_con": [
         "new approach methodologies",
-        "trustworthy AI",
         "affective computing emotion recognition",
         "emotion recognition speech",
-        "Alzheimer early diagnosis artificial intelligence",
         "pattern recognition sensors"
       ],
       "apertura": "aperto",
@@ -21427,6 +21505,78 @@
         "motivo": "Il record non dichiara l'ammissibilità: leggere le condizioni del topic"
       },
       "testo_fonte": "Expected Outcome: Proposals will deliver on the impact “A more open, equitable and inclusive research and innovation ecosystem”, contributing to the ERA Structural Policy “Enabling open science via sharing and re-use of data, including through the European Open Science Cloud (EOSC)”. Project results are expected to contribute to all of the following expected outcomes: Increased number of EU research performing organisations (RPOs) with well-developed policies on open access publications, which include clause(s) for rights retention; Higher share of research publications in open access across the EU and Associated Countries, especially in low-performing countries with respect to open access; Increase of access to and preservation of scientific information through institutional infrastructures, such as repositories. Scope: While the EU is making progress on its open access objectives, recent reports show that there is still significant room for improvement. There is variable progress across Member States and Associated Countries, and less growth in open access through repositories compared to open access publishing. Rights retention [1] strategies, embedded in institutional or funder policies and requirements, have been identified as non-legislative measures with very good potential to support the uptake of open access. At the same time, such strategies empower researchers and institutions to safeguard their rights. The cOAlition S of research funders has supported the implementation of relevant policies among funding organisations to enable open access, while research institutions in some EU and Associated Countries have started to implement rights retention strategies and policies with increasing success. This topic aims to support RPOs across the EU to work strategically on rights retention policies to boost open access and reuse of scientific information. Proposals should enable RPOs to adopt and/or expand their policies on open access and rights retention tailored to specific national legal and policy contexts. They should also consider related issues such as research assessment and its reform, the costs of providing open access, and different disciplinary practices and needs, among others. Consortia may comprise RPOs, libraries, policy-makers, funders, and others. To achieve the expected outcomes, proposals should address at least the activities outlined below and propose any additional, complementary activities: Develop networks of research institutions working towards aligned institutional policies to enable open access through rights retention; Produce comprehensive guidance, tools and training materials, and document lessons learnt and best practice to support RPOs to adopt and expand policies on rights retention; Design strategies to maximise approval and adoption of rights retention and open access policies by researchers. [1] Rights retention means that authors or their institutions retain copyright and sufficient rights over scholarly works under publication to make them immediately available and reusable under an open license, that is a CC BY or equivalent license, independent of publisher policies. Such rights retention may apply to either the final publishable form (Version of Record) and/or the version accepted for publication, including all changes made during the peer review process (Author Accepted Manuscript). Pillar I: Facilitating development of institutional open access policies through the retention of intellectual property rights Pillar I: Facilitating development of institutional open access policies through the retention of intellectual property rights",
+      "rilevanza": {
+        "punteggio": 0,
+        "stato": "parole_chiave",
+        "motivazione": "Nessun termine dei temi nel testo.",
+        "temi": [],
+        "evidenze": [],
+        "destinatari": {
+          "valore": "non_indicato",
+          "citazione": null
+        },
+        "rubrica": "parole-chiave-31",
+        "ambiti": [],
+        "cancro": false,
+        "linee": [],
+        "ruolo": "supporto",
+        "contributi": []
+      },
+      "prima_visto": "2026-10-29",
+      "iniziale": true
+    },
+    {
+      "canale": "Europa",
+      "ente": "Commissione europea (Funding & Tenders Portal)",
+      "titolo": "HORIZON-WIDERA-2027-05-ERA-03: Pillar III: Science comes to town 2029",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-widera-2027-05-era-03",
+      "data_lettura": "2026-12-16",
+      "trovato_con": [
+        "new approach methodologies",
+        "trustworthy AI",
+        "data-driven science",
+        "affective computing emotion recognition",
+        "emotion recognition speech",
+        "pattern recognition sensors"
+      ],
+      "apertura": "aperto",
+      "scadenza": {
+        "valore": "2027-03-11",
+        "stato": "confermato",
+        "citazione": "2027-03-11T00:00:00.000+0000",
+        "motivo": null
+      },
+      "apertura_data": {
+        "valore": "2026-12-08",
+        "stato": "confermato",
+        "citazione": "startDate: 2026-12-08T00:00:00.000+0000",
+        "motivo": null
+      },
+      "tipo_azione": {
+        "valore": "Coordination and Support Action (reti, coordinamento, supporto)",
+        "stato": "da_verificare",
+        "citazione": "HORIZON-CSA",
+        "motivo": "Più tipi di azione nel record: verificare"
+      },
+      "durata": {
+        "valore": "30 months",
+        "stato": "confermato",
+        "citazione": "duration of the project is between 24 and 30 months",
+        "motivo": null
+      },
+      "budget": {
+        "valore": null,
+        "stato": "non_presente",
+        "citazione": null,
+        "motivo": "Estrazione del budget non ancora implementata"
+      },
+      "ammissibilita": {
+        "valore": null,
+        "stato": "non_presente",
+        "citazione": null,
+        "motivo": "Il record non dichiara l'ammissibilità: leggere le condizioni del topic"
+      },
+      "testo_fonte": "Expected Outcome: The successful proposal will deliver on the impact “Increased alignment of research with society’s needs, expectations and values”. Project results are expected to contribute to all of the following expected outcomes: Strengthened capacity, networks and involvement of the participating cities in science communication and citizen engagement in science; More informed, evidence-based policymaking and increased public engagement through inclusive and participatory discussions and debates on science and R&amp;I policy; Improved attractiveness of diverse careers in R&amp;I for younger generations. Scope: This topic supports a small group of cities in organising and hosting a joint 1-year programme “Science comes to town 2029”. The programme should have a robust concept and brand focusing on connecting citizens and science while involving all relevant stakeholders (e.g., researchers, research funders, policymakers, publishers, citizens, civil society organisations, and business community). Various events and activities should be organised, highlighting the latest R&amp;I developments and their contribution to society (including projects supported by national/regional/EU funds). Applicants should experiment with novel formats that are inclusive and participatory and engage diverse age and social groups at local, regional, and European levels. In project activities, particular attention should be paid to promoting inclusive gender equality and addressing gender-specific challenges. Special emphasis should be placed on exploring and supporting citizen science to promote both science education and multiple forms of public engagement with science. In addition, the programme of activities should include the following two components: EUCYS (European Union Contest for Young Scientists): science competition, awarding prizes and awards, for 14- to 20-year-olds who are first prize winners of national science contests for school science projects. EU TalentOn (European Union Contest for Early Career Researchers): science competition, awarding prizes and awards, bringing together at least 100 early-career researchers, 21-35 of age, to work on scientific solutions to societal challenges. The 2029 editions of EUCYS and EU TalentOn will take place in the third quarter of 2029, customarily in September [1] . Applicants are encouraged to establish synergies with the European Researchers’ Night and the Researchers at School initiative, funded by Marie Skłodowska-Curie Actions [2] . Programmed activities should create a link with the preceding [3] and subsequent edition of “Science comes to town”, fostering cohesion and growth of the initiative. The programme should take place in a minimum of 3 and maximum of 6 cities located in at least 3 different Members States and/or Associated Countries, with the majority located in Member States. The consortium can include organisations that can represent the host cities and/or join them in designing and implementing the project activities. Local partners that provide a connection to R&amp;I should be included. Applicants should provide commitment letters from the public authorities of each participating city, signed by the highest authorities (such as the mayor or equivalent city governance representative), demonstrating strong commitment for the activities included in the proposal. The proposal should clearly explain how the city will contribute to the initiative and outline its specific roles, resources, and support. Proposals should demonstrate the consortium’s ability to mobilise substantial resources beyond the Union contribution, including monetary or in-kind sponsorships, to support and expand the planned activities. Applicants may choose to further increase the impact and added value by incorporating additional events and activities, financed by other resources, by engaging ‘satellite’ cities to reach more communities. The consortium will report on the implementation of the planned activities and events not covered by the grant but will not report or declare the related costs, in order to limit administrative effort. Proposals should include the overall concept for the programmed activities, detailing the focus and scope of activities, the outreach strategy, and the contribution to the long-term vision for the cities, while specifying clearly: a) events (including EUCYS and EU TalentOn) and activities (e.g., overall coordination and communication activities) that will be funded partially or fully by the Union contribution; b) activities and events that will be financed by the participating cities, ‘satellite’ cities, sponsorship and other resources (i.e., activities not funded by the Union contribution). Proposals should present a breakdown of all additional resources. Annexes should be used only for commitment letters, not for extra budget related details. The consortium will submit a detailed draft programme of activities for approval by the granting authority, no later than three months prior to the official programme launch. The financial support to third parties can only be provided in the form of prizes to the total amount of €70 000 for EUCYS and €100 000 for EU TalentOn. The expected duration of the project is between 24 and 30 months. [1] More information can be found on the contest websites (see also specific organisational aspects in the respective background notes), https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/eucys_en ; https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/eu-talenton_en . [2] https://marie-sklodowska-curie-actions.ec.europa.eu/actions/msca-citizens . [3] See “Science comes to town 2028” in WIDERA work programme 2026-2027. Pillar III: Science comes to town 2029 Pillar III: Science comes to town 2029",
       "rilevanza": {
         "punteggio": 0,
         "stato": "parole_chiave",
@@ -26764,7 +26914,6 @@
       "data_lettura": "2026-12-16",
       "trovato_con": [
         "trustworthy AI",
-        "AI water environment climate",
         "consumer behaviour neuroscience",
         "air quality sensors",
         "AI energy manufacturing"
@@ -28163,77 +28312,6 @@
     {
       "canale": "Europa",
       "ente": "Commissione europea (Funding & Tenders Portal)",
-      "titolo": "HORIZON-HLTH-2027-01-ENVHLTH-MISSCLIMA-03: Tools and technologies to support health adaptation to climate change",
-      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-envhlth-missclima-03",
-      "data_lettura": "2026-12-16",
-      "trovato_con": [
-        "AI agriculture food",
-        "food quality sensors"
-      ],
-      "apertura": "aperto",
-      "scadenza": {
-        "valore": "2027-02-17",
-        "stato": "confermato",
-        "citazione": "2027-02-17T00:00:00.000+0000",
-        "motivo": null
-      },
-      "apertura_data": {
-        "valore": "2026-10-29",
-        "stato": "confermato",
-        "citazione": "startDate: 2026-10-29T00:00:00.000+0000",
-        "motivo": null
-      },
-      "tipo_azione": {
-        "valore": "Research and Innovation Action (ricerca e innovazione)",
-        "stato": "da_verificare",
-        "citazione": "HORIZON-RIA",
-        "motivo": "Più tipi di azione nel record: verificare"
-      },
-      "durata": {
-        "valore": null,
-        "stato": "non_presente",
-        "citazione": null,
-        "motivo": "Durata non indicata nei campi dell'API: leggere la scheda del topic"
-      },
-      "budget": {
-        "valore": null,
-        "stato": "non_presente",
-        "citazione": null,
-        "motivo": "Estrazione del budget non ancora implementata"
-      },
-      "ammissibilita": {
-        "valore": null,
-        "stato": "non_presente",
-        "citazione": null,
-        "motivo": "Il record non dichiara l'ammissibilità: leggere le condizioni del topic"
-      },
-      "testo_fonte": "Expected Outcome: This topic aims at supporting activities that are enabling or contributing to one or several expected impacts of destination “Living and working in a health-promoting environment” and the EU Mission on Adaptation to Climate Change. To that end, proposals under this topic should aim to deliver results that are directed at, tailored towards and contributing to most of the following expected outcomes: Populations, public authorities and healthcare systems benefit from innovative solutions and technologies to increase surveillance and prevention and reduce climatic and environmental health risks. Policymakers and public authorities develop and implement environment, climate change and health policies and interventions supported by nearly fit-for-use solutions that can be further upscaled and deployed. Scope: Enhancing the adaptive capacity and resilience of healthcare systems and communities is crucial to prevent and reduce the health impacts of climate change. However, many of the urgently needed technologies, tools, systems and solutions are still at an early developmental stage, relying on further support for development and testing. Proposals under this topic are expected to close this gap and build on innovations being developed in the field, supported through, among others, EU Research and Innovation (R&amp;I) funding. In this context, Pre-commercial Procurement (PCP) projects can drive innovation and speed up the development of technologies for health adaptation to climate change by supporting the research and development of solutions to increase the resilience and preparedness of healthcare systems, communities and individuals against climate change. By focusing on early-stage solutions, PCP fosters collaboration between public sector buyers (e.g. public authorities, local authorities, health organisations) and private developers to create climate adaptation technologies, systems and solutions in the context of human health. These solutions will accelerate the transition to more climate-resilient healthcare systems and societies. PCP actions target consortia of procurers with similar needs that want to jointly procure the development of innovative solutions for supporting adaptation efforts. This topic does not provide direct funding to developers, industry or research organisations to perform Research and Development (R&amp;D). They will be able to respond to the call for tenders launched by consortia of procurers funded under this topic. Proposals under this topic should support the development of innovative solutions, tools and models to enhance surveillance, prediction, prevention, risk management and diagnosis (e.g. testing), supporting the adaptation, resilience, and preparedness of healthcare systems and populations to climatic and climate-related environmental health risks. More specifically proposals can support any of the areas listed below: Geospatial technologies and decision-support frameworks that help local authorities and healthcare providers track at “high resolution” and better manage direct and indirect health risks related to climate change. Real-time risk surveillance and early-warning technologies and monitoring tools that provide critical information for timely decision-making and responses related to the health risks of climate change. Technologies and solutions that facilitate the transition to climate-resilient healthcare facilities and services. Activities targeting the general infrastructure (e.g. ventilation, construction or refurbishment) are out of scope. Technologies, tools, procedures and solutions for health risk management, prevention and resilience, enhancing strategies and interventions for health adaptation to climate change in communities and occupational settings. Innovative tools reducing risk and exposure to climate related environmental factors that exacerbate health risks. This topic considers tools and technologies that could be developed and tested to support adaptation at both the community and healthcare system levels [1] . This approach would comprehensively address the needs of health authorities and those of local authorities and public organisations involved in risk management. Consortium composition could include diverse stakeholders such as hospitals, primary healthcare providers, domestic care services, municipalities, civil protection entities and government agencies. The focus can extend beyond climate variables to include other related environmental and ecological factors (for example air pollution) that interact with climate change and impact public health. Proposals are encouraged to consider, where relevant, the data, expertise and services offered by European research infrastructures [2] in the environment, climate and health domain. Continuous dialogue between demand and supply side is required for the success of PCPs, therefore the effective involvement of end users should be considered in the proposal. Involvement of procurement decision makers is needed to ensure that end solution(s) are adopted by healthcare systems and/or local authorities and public organisations increasing the societal impact of the related research activities. Therefore, procurers should declare in the proposal their interest to purchase at least one solution resulting from the PCP in case the PCP delivers successful solutions and indicate whether they will i) procure the solution(s) as part of the PCP or ii) in a separate follow-up procurement after the PCP. In the first case, procurers can implement the project as a fast-track PCP (see section H of the General Annexes of this Work Programme for further details) and foresee the budget to purchase at least one solution during the PCP. In the second case, the procurers should include in the proposal a deliverable that prepares the follow-up procurement to purchase successful solution(s) after the PCP. This topic is co-financed by the EU Mission on Adaptation to climate change [3] and supports the follow up to the 2023 Communication on the Missions [4] . Projects are encouraged to channel their activities through the Mission Implementation Platform [5] and the Mission’s Community of Practice [6] . [1] For digital technologies concerned, appropriate measures for the security of the communications between the intended parties should be considered, in particular based on the use of post-quantum cryptography. [2] The catalogue of European Strategy Forum on Research Infrastructures (ESFRI) research infrastructures portfolio can be browsed on the ESFRI website: https://ri-portfolio.esfri.eu [3] https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe/eu-missions-horizon-europe/adaptation-climate-change_en [4] https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52023DC0457&amp;qid=1693304388860 [5] Initially established by MIP4Adapt ( https://climate-adapt.eea.europa.eu/en/mission/the-mission/about-mip4adapt , https://fedarene.org/project/mip4adapt ) and extended under the contract CINEA/2025/OP/0014. [6] https://climate-adapt.eea.europa.eu/en/mission/community-of-practice Tools and technologies to support health adaptation to climate change Tools and technologies to support health adaptation to climate change",
-      "rilevanza": {
-        "punteggio": 0,
-        "stato": "parole_chiave",
-        "motivazione": "Nessun termine dei temi nel testo.",
-        "temi": [],
-        "evidenze": [],
-        "destinatari": {
-          "valore": "non_indicato",
-          "citazione": null
-        },
-        "rubrica": "parole-chiave-31",
-        "ambiti": [
-          "salute",
-          "ambiente_acqua"
-        ],
-        "cancro": false,
-        "linee": [],
-        "ruolo": "supporto",
-        "contributi": []
-      },
-      "prima_visto": "2026-10-29",
-      "iniziale": true
-    },
-    {
-      "canale": "Europa",
-      "ente": "Commissione europea (Funding & Tenders Portal)",
       "titolo": "ERASMUS-JMO-2027-HEI-TCH-RSCH-CHAIR: ERASMUS-JMO-2027-CHAIR",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-jmo-2027-hei-tch-rsch-chair",
       "data_lettura": "2026-12-16",
@@ -29357,6 +29435,143 @@
         },
         "rubrica": "parole-chiave-31",
         "ambiti": [],
+        "cancro": false,
+        "linee": [],
+        "ruolo": "supporto",
+        "contributi": []
+      },
+      "prima_visto": "2026-10-29",
+      "iniziale": true
+    },
+    {
+      "canale": "Europa",
+      "ente": "Commissione europea (Funding & Tenders Portal)",
+      "titolo": "ERASMUS-EDU-2027-POL-EXP-T01-EdTech: Developing a European quality assurance framework for educational technology (EdTech)",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-pol-exp-t01-edtech",
+      "data_lettura": "2026-12-16",
+      "trovato_con": [
+        "air quality sensors",
+        "food quality sensors"
+      ],
+      "apertura": "aperto",
+      "scadenza": {
+        "valore": "2027-03-11",
+        "stato": "confermato",
+        "citazione": "2027-03-11T00:00:00.000+0000",
+        "motivo": null
+      },
+      "apertura_data": {
+        "valore": "2026-12-16",
+        "stato": "confermato",
+        "citazione": "startDate: 2026-12-16T00:00:00.000+0000",
+        "motivo": null
+      },
+      "tipo_azione": {
+        "valore": null,
+        "stato": "non_presente",
+        "citazione": null,
+        "motivo": "Il record del portale non indica il tipo di azione"
+      },
+      "durata": {
+        "valore": null,
+        "stato": "non_presente",
+        "citazione": null,
+        "motivo": "Durata non indicata nei campi dell'API: leggere la scheda del topic"
+      },
+      "budget": {
+        "valore": null,
+        "stato": "non_presente",
+        "citazione": null,
+        "motivo": "Estrazione del budget non ancora implementata"
+      },
+      "ammissibilita": {
+        "valore": null,
+        "stato": "non_presente",
+        "citazione": null,
+        "motivo": "Il record non dichiara l'ammissibilità: leggere le condizioni del topic"
+      },
+      "testo_fonte": "Scope: More information about this topic is available in the Call document for European policy experimentations - 2nd Call (ERASMUS-EDU-2027-POL-EXP). Developing a European quality assurance framework for educational technology (EdTech) Developing a European quality assurance framework for educational technology (EdTech)",
+      "rilevanza": {
+        "punteggio": 0,
+        "stato": "parole_chiave",
+        "motivazione": "Nessun termine dei temi nel testo.",
+        "temi": [],
+        "evidenze": [],
+        "destinatari": {
+          "valore": "non_indicato",
+          "citazione": null
+        },
+        "rubrica": "parole-chiave-31",
+        "ambiti": [],
+        "cancro": false,
+        "linee": [],
+        "ruolo": "supporto",
+        "contributi": []
+      },
+      "prima_visto": "2026-12-16"
+    },
+    {
+      "canale": "Europa",
+      "ente": "Commissione europea (Funding & Tenders Portal)",
+      "titolo": "HORIZON-HLTH-2027-01-ENVHLTH-MISSCLIMA-03: Tools and technologies to support health adaptation to climate change",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-envhlth-missclima-03",
+      "data_lettura": "2026-12-16",
+      "trovato_con": [
+        "food quality sensors"
+      ],
+      "apertura": "aperto",
+      "scadenza": {
+        "valore": "2027-02-17",
+        "stato": "confermato",
+        "citazione": "2027-02-17T00:00:00.000+0000",
+        "motivo": null
+      },
+      "apertura_data": {
+        "valore": "2026-10-29",
+        "stato": "confermato",
+        "citazione": "startDate: 2026-10-29T00:00:00.000+0000",
+        "motivo": null
+      },
+      "tipo_azione": {
+        "valore": "Research and Innovation Action (ricerca e innovazione)",
+        "stato": "da_verificare",
+        "citazione": "HORIZON-RIA",
+        "motivo": "Più tipi di azione nel record: verificare"
+      },
+      "durata": {
+        "valore": null,
+        "stato": "non_presente",
+        "citazione": null,
+        "motivo": "Durata non indicata nei campi dell'API: leggere la scheda del topic"
+      },
+      "budget": {
+        "valore": null,
+        "stato": "non_presente",
+        "citazione": null,
+        "motivo": "Estrazione del budget non ancora implementata"
+      },
+      "ammissibilita": {
+        "valore": null,
+        "stato": "non_presente",
+        "citazione": null,
+        "motivo": "Il record non dichiara l'ammissibilità: leggere le condizioni del topic"
+      },
+      "testo_fonte": "Expected Outcome: This topic aims at supporting activities that are enabling or contributing to one or several expected impacts of destination “Living and working in a health-promoting environment” and the EU Mission on Adaptation to Climate Change. To that end, proposals under this topic should aim to deliver results that are directed at, tailored towards and contributing to most of the following expected outcomes: Populations, public authorities and healthcare systems benefit from innovative solutions and technologies to increase surveillance and prevention and reduce climatic and environmental health risks. Policymakers and public authorities develop and implement environment, climate change and health policies and interventions supported by nearly fit-for-use solutions that can be further upscaled and deployed. Scope: Enhancing the adaptive capacity and resilience of healthcare systems and communities is crucial to prevent and reduce the health impacts of climate change. However, many of the urgently needed technologies, tools, systems and solutions are still at an early developmental stage, relying on further support for development and testing. Proposals under this topic are expected to close this gap and build on innovations being developed in the field, supported through, among others, EU Research and Innovation (R&amp;I) funding. In this context, Pre-commercial Procurement (PCP) projects can drive innovation and speed up the development of technologies for health adaptation to climate change by supporting the research and development of solutions to increase the resilience and preparedness of healthcare systems, communities and individuals against climate change. By focusing on early-stage solutions, PCP fosters collaboration between public sector buyers (e.g. public authorities, local authorities, health organisations) and private developers to create climate adaptation technologies, systems and solutions in the context of human health. These solutions will accelerate the transition to more climate-resilient healthcare systems and societies. PCP actions target consortia of procurers with similar needs that want to jointly procure the development of innovative solutions for supporting adaptation efforts. This topic does not provide direct funding to developers, industry or research organisations to perform Research and Development (R&amp;D). They will be able to respond to the call for tenders launched by consortia of procurers funded under this topic. Proposals under this topic should support the development of innovative solutions, tools and models to enhance surveillance, prediction, prevention, risk management and diagnosis (e.g. testing), supporting the adaptation, resilience, and preparedness of healthcare systems and populations to climatic and climate-related environmental health risks. More specifically proposals can support any of the areas listed below: Geospatial technologies and decision-support frameworks that help local authorities and healthcare providers track at “high resolution” and better manage direct and indirect health risks related to climate change. Real-time risk surveillance and early-warning technologies and monitoring tools that provide critical information for timely decision-making and responses related to the health risks of climate change. Technologies and solutions that facilitate the transition to climate-resilient healthcare facilities and services. Activities targeting the general infrastructure (e.g. ventilation, construction or refurbishment) are out of scope. Technologies, tools, procedures and solutions for health risk management, prevention and resilience, enhancing strategies and interventions for health adaptation to climate change in communities and occupational settings. Innovative tools reducing risk and exposure to climate related environmental factors that exacerbate health risks. This topic considers tools and technologies that could be developed and tested to support adaptation at both the community and healthcare system levels [1] . This approach would comprehensively address the needs of health authorities and those of local authorities and public organisations involved in risk management. Consortium composition could include diverse stakeholders such as hospitals, primary healthcare providers, domestic care services, municipalities, civil protection entities and government agencies. The focus can extend beyond climate variables to include other related environmental and ecological factors (for example air pollution) that interact with climate change and impact public health. Proposals are encouraged to consider, where relevant, the data, expertise and services offered by European research infrastructures [2] in the environment, climate and health domain. Continuous dialogue between demand and supply side is required for the success of PCPs, therefore the effective involvement of end users should be considered in the proposal. Involvement of procurement decision makers is needed to ensure that end solution(s) are adopted by healthcare systems and/or local authorities and public organisations increasing the societal impact of the related research activities. Therefore, procurers should declare in the proposal their interest to purchase at least one solution resulting from the PCP in case the PCP delivers successful solutions and indicate whether they will i) procure the solution(s) as part of the PCP or ii) in a separate follow-up procurement after the PCP. In the first case, procurers can implement the project as a fast-track PCP (see section H of the General Annexes of this Work Programme for further details) and foresee the budget to purchase at least one solution during the PCP. In the second case, the procurers should include in the proposal a deliverable that prepares the follow-up procurement to purchase successful solution(s) after the PCP. This topic is co-financed by the EU Mission on Adaptation to climate change [3] and supports the follow up to the 2023 Communication on the Missions [4] . Projects are encouraged to channel their activities through the Mission Implementation Platform [5] and the Mission’s Community of Practice [6] . [1] For digital technologies concerned, appropriate measures for the security of the communications between the intended parties should be considered, in particular based on the use of post-quantum cryptography. [2] The catalogue of European Strategy Forum on Research Infrastructures (ESFRI) research infrastructures portfolio can be browsed on the ESFRI website: https://ri-portfolio.esfri.eu [3] https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe/eu-missions-horizon-europe/adaptation-climate-change_en [4] https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52023DC0457&amp;qid=1693304388860 [5] Initially established by MIP4Adapt ( https://climate-adapt.eea.europa.eu/en/mission/the-mission/about-mip4adapt , https://fedarene.org/project/mip4adapt ) and extended under the contract CINEA/2025/OP/0014. [6] https://climate-adapt.eea.europa.eu/en/mission/community-of-practice Tools and technologies to support health adaptation to climate change Tools and technologies to support health adaptation to climate change",
+      "rilevanza": {
+        "punteggio": 0,
+        "stato": "parole_chiave",
+        "motivazione": "Nessun termine dei temi nel testo.",
+        "temi": [],
+        "evidenze": [],
+        "destinatari": {
+          "valore": "non_indicato",
+          "citazione": null
+        },
+        "rubrica": "parole-chiave-31",
+        "ambiti": [
+          "salute",
+          "ambiente_acqua"
+        ],
         "cancro": false,
         "linee": [],
         "ruolo": "supporto",
